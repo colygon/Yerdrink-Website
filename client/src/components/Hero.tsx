@@ -35,19 +35,6 @@ export default function Hero() {
             MORE THAN<br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-lime-300 to-primary">A MATE</span>
           </h1>
-          
-          <p className="text-xl md:text-2xl text-gray-200 max-w-2xl mx-auto mb-10 font-light">
-            Hydration. Electrolytes. Clean Water Impact.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button size="lg" className="bg-primary text-black hover:bg-primary/90 text-lg px-8 py-6 rounded-full font-bold">
-              Request Deck
-            </Button>
-            <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/10 text-lg px-8 py-6 rounded-full font-bold">
-              Taste the Future
-            </Button>
-          </div>
         </motion.div>
       </div>
 
