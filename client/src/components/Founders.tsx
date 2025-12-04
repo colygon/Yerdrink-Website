@@ -52,6 +52,7 @@ export default function Founders() {
               <li>• Built networks across music, nightlife & civic partners</li>
               <li>• Award Winner for philanthropy & diversity</li>
               <li>• 25,000+ subscriber network with top-tier engagement and audience trust</li>
+              <li>• Fun fact: Willie Mays was one of Adam’s closest friends (and greatest mentors)</li>
             </ul>
           </motion.div>
 
