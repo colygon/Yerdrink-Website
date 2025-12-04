@@ -13,7 +13,7 @@ export default function BrandTicker() {
   ];
 
   return (
-    <div className="py-6 bg-black text-primary overflow-hidden border-y border-white/10 relative z-20">
+    <div id="brand-ticker" className="py-6 bg-black text-primary overflow-hidden border-y border-white/10 relative z-20">
       <div className="flex overflow-hidden">
         <div className="animate-marquee flex items-center whitespace-nowrap">
           {[...items, ...items, ...items].map((item, i) => (

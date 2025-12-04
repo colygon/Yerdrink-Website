@@ -39,9 +39,12 @@ export default function Hero() {
       </div>
 
       <motion.div 
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50 cursor-pointer hover:text-white transition-colors"
         animate={{ y: [0, 10, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}
+        onClick={() => {
+          document.getElementById('brand-ticker')?.scrollIntoView({ behavior: 'smooth' });
+        }}
       >
         <ArrowDown className="w-8 h-8" />
       </motion.div>

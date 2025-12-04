@@ -17,6 +17,7 @@ import CulturalShift from "@/components/CulturalShift";
 import MarketingStrategy from "@/components/MarketingStrategy";
 import Traction from "@/components/Traction";
 import Investment from "@/components/Investment";
+import Navbar from "@/components/Navbar";
 import { motion, useScroll, useSpring } from "framer-motion";
 
 export default function Home() {
@@ -34,6 +35,8 @@ export default function Home() {
         className="fixed top-0 left-0 right-0 h-1.5 bg-primary z-50 origin-left"
         style={{ scaleX }}
       />
+      
+      <Navbar />
 
       <main className="relative">
         <Hero />
