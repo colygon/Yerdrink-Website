@@ -35,8 +35,8 @@ export default function Hero() {
             More Than A Mate
           </h2>
           
-          <p className="text-lg md:text-xl text-[#1A3C28]/80 max-w-2xl mx-auto mb-10 font-sans font-medium tracking-wide">
-            ORGANIC SPARKLING YERBA MATE • COCONUT WATER • LIME • ELECTROLYTES
+          <p className="text-lg md:text-xl text-[#1A3C28]/80 max-w-3xl mx-auto mb-10 font-sans font-medium tracking-wide">
+            CLEAN ENERGY • HYDRATION • ELECTROLYTES • CLEAN WATER IMPACT
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
