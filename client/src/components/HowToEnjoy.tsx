@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import cocktailImage from "@assets/generated_images/lighter_golden_cocktail_showing_full_glass_and_bottom.png";
+import cocktailImage from "@assets/generated_images/lighter_golden_cocktail_with_minimal_ice_showing_full_glass.png";
 
 export default function HowToEnjoy() {
   return (
