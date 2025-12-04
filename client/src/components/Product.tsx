@@ -164,7 +164,7 @@ export default function Product() {
                       {[
                         { name: "Yerdrink (12oz)", na: "10mg", k: "100mg", mg: "98mg", sugar: "5g", organic: "Yes", highlight: true },
                         { name: "LMNT Packet", na: "1000mg", k: "200mg", mg: "60mg", sugar: "0g", organic: "No" },
-                        { name: "BodyArmor Flash I.V.", na: "530mg", k: "720mg", mg: "65mg", sugar: "15g", organic: "No" },
+                        { name: "BodyArmor Strawberry Banana (16oz)", na: "~30mg", k: "~680mg", mg: "~75mg", sugar: "~25g", organic: "No" },
                         { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-", sugar: "11g", organic: "No" },
                         { name: "Gatorade (12oz)", na: "160mg", k: "50mg", mg: "-", sugar: "21g", organic: "No" },
                       ].map((item, i) => (
