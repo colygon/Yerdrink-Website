@@ -5,6 +5,7 @@ import ProblemSolution from "@/components/ProblemSolution";
 import Product from "@/components/Product";
 import Impact from "@/components/Impact";
 import Founders from "@/components/Founders";
+import ParentCompany from "@/components/ParentCompany";
 import Distribution from "@/components/Distribution";
 import BusinessModel from "@/components/BusinessModel";
 import Closing from "@/components/Closing";
@@ -55,6 +56,7 @@ export default function Home() {
         </div>
         
         <Founders />
+        <ParentCompany />
         <Traction />
         <Distribution />
         <MarketingStrategy />
