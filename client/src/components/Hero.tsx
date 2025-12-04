@@ -29,7 +29,7 @@ export default function Hero() {
             className="w-64 md:w-80 mx-auto mb-8 drop-shadow-[0_0_15px_rgba(132,204,22,0.5)]"
           />
           <h2 className="text-primary text-xl md:text-2xl font-bold tracking-widest uppercase mb-4">
-            Hydration + Clean Energy + Electrolytes + Sparkling + Yerba Mate + Coconut Water + Lime
+            Yerba Mate + Coconut Water + Lime + Electrolytes = Hydration + Clean Energy + Sparkling
           </h2>
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-display font-black leading-tight text-white mb-6 drop-shadow-2xl">
             MORE THAN<br />
