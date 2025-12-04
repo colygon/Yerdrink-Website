@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import canImage from "@assets/Untitled_design_(4)_copy_4_1764837438041.png";
+import canImage from "@assets/Untitled_design_(4)_copy_5_1764837644612.png";
 import nutritionLabel from "@assets/Screenshot_2025-12-03_at_7.22.22_PM_1764827567350.png";
 import {
   Dialog,
