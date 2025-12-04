@@ -51,7 +51,7 @@ export default function Founders() {
               <p className="text-primary font-bold mb-6">Co-Founder</p>
               <ul className="space-y-3 text-muted-foreground text-left w-full">
                 <li>• 750+ cultural events produced since 2020</li>
-                <li>• Built networks across music, nightlife & civic partners</li>
+                <li>• Super Connector: Built networks across music, nightlife & civic partners</li>
                 <li>• Award Winner for philanthropy & diversity</li>
                 <li>• 25,000+ subscriber network with top-tier engagement and audience trust</li>
                 <li>• Fun fact: Willie Mays was one of Adam’s closest friends (and greatest mentors)</li>
