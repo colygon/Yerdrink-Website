@@ -1,11 +1,12 @@
 import { motion } from "framer-motion";
 import { User } from "lucide-react";
 import foundersImage from "@assets/IMG_7089_1764833854156.jpg";
+import lunaImage from "@assets/Untitled_design_(4)_copy_2_1764834721337.png";
 
 export default function Founders() {
   return (
-    <section className="py-24 bg-zinc-50 dark:bg-zinc-900">
-      <div className="container px-4 mx-auto">
+    <section className="py-24 bg-zinc-50 dark:bg-zinc-900 overflow-hidden">
+      <div className="container px-4 mx-auto relative">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -32,7 +33,7 @@ export default function Founders() {
           </div>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-16 relative z-10">
           
           {/* Adam */}
           <motion.div 
@@ -76,6 +77,26 @@ export default function Founders() {
           </motion.div>
 
         </div>
+
+        {/* Luna */}
+        <motion.div
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="flex flex-col items-center justify-center"
+        >
+          <div className="w-48 md:w-64 relative">
+             <img 
+              src={lunaImage} 
+              alt="Luna the Bulldog" 
+              className="w-full h-auto object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-300"
+            />
+            <div className="absolute -right-4 -top-4 bg-white dark:bg-zinc-800 px-4 py-2 rounded-full shadow-lg border border-border -rotate-12">
+              <p className="font-display font-bold text-primary text-sm">Luna 🐾</p>
+            </div>
+          </div>
+        </motion.div>
+
       </div>
     </section>
   );
