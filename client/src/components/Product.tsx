@@ -112,6 +112,8 @@ export default function Product() {
                       { name: "Red Bull (12 oz)", amount: "~114mg", width: "57%" },
                       { name: "Yerdrink (12 oz)", amount: "90mg", width: "45%", highlight: true },
                       { name: "Coffee (1 cup)", amount: "~80mg", width: "40%" },
+                      { name: "Green Tea (1 cup)", amount: "~35mg", width: "18%" },
+                      { name: "Hojicha Tea (1 cup)", amount: "~8mg", width: "4%" },
                     ].map((item, i) => (
                       <div key={i} className={`flex items-center gap-4 text-sm ${item.highlight ? "font-bold" : "text-muted-foreground"}`}>
                         <div className="w-1/2 md:w-64 shrink-0 truncate" title={item.name}>{item.name}</div>
