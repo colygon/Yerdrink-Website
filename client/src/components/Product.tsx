@@ -167,6 +167,7 @@ export default function Product() {
                         { name: "BodyArmor Strawberry Banana (16oz)", na: "30mg", k: "680mg", mg: "75mg", sugar: "25g", organic: "No" },
                         { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-", sugar: "11g", organic: "No" },
                         { name: "Gatorade (12oz)", na: "160mg", k: "50mg", mg: "-", sugar: "21g", organic: "No" },
+                        { name: "Powerade (12oz)", na: "160mg", k: "50mg", mg: "-", sugar: "21g", organic: "No" },
                       ].map((item, i) => (
                         <TableRow key={i} className={`border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 ${item.highlight ? "bg-primary/10 hover:bg-primary/20" : ""}`}>
                           <TableCell className={`font-medium pl-4 ${item.highlight ? "text-primary-dark font-bold" : ""}`}>{item.name}</TableCell>
