@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import canImage from "@assets/YerDrink_CANWORKS_Template2024_12ozSTD_1_1764825908731.jpg";
+import canImage from "@assets/Untitled_design_(4)_copy_4_1764837438041.png";
 import nutritionLabel from "@assets/Screenshot_2025-12-03_at_7.22.22_PM_1764827567350.png";
 import {
   Dialog,
