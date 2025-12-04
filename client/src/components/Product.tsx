@@ -77,7 +77,7 @@ export default function Product() {
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-black/60 backdrop-blur-sm p-4 text-center">
                   <p className="text-white font-bold text-sm tracking-wider">Sweeteners for all lifestyles & diabetic-friendly.</p>
-                  <p className="text-white/80 text-xs">Organic Demerara • Organic Erythritol</p>
+                  <p className="text-white/80 text-xs">Organic Demerara • Organic Erythritol • No Refined Sugar</p>
                 </div>
               </div>
             </motion.div>
