@@ -75,10 +75,9 @@ export default function Product() {
                   alt="Organic Demerara Sugar & Erythritol" 
                   className="w-full h-64 object-cover"
                 />
-                <div className="absolute bottom-0 left-0 right-0 bg-black/70 backdrop-blur-md p-4 text-center">
-                  <p className="text-white/90 text-xs leading-relaxed font-medium">
-                    "Cleaner glycemic curve than refined sugar — Erythritol and Demerara are more diabetic-friendly, for all lifestyles and generations."
-                  </p>
+                <div className="absolute bottom-0 left-0 right-0 bg-black/60 backdrop-blur-sm p-4 text-center">
+                  <p className="text-white font-bold text-sm tracking-wider">DIABETIC SAFE</p>
+                  <p className="text-white/80 text-xs">Organic Demerara • Organic Erythritol</p>
                 </div>
               </div>
             </motion.div>
