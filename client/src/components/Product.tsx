@@ -6,6 +6,14 @@ import {
   DialogContent,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
 import { Eye } from "lucide-react";
 
@@ -130,6 +138,41 @@ export default function Product() {
                       </div>
                     ))}
                   </div>
+                </div>
+              </div>
+
+              {/* Electrolyte Comparison Table */}
+              <div className="bg-zinc-50 dark:bg-zinc-900 rounded-2xl border border-border overflow-hidden">
+                <div className="p-4 bg-zinc-100 dark:bg-zinc-800/50 border-b border-border">
+                  <h3 className="font-display font-bold text-lg flex items-center gap-2">
+                    <span className="text-secondary">💧</span> ELECTROLYTE LANDSCAPE
+                  </h3>
+                </div>
+                <div className="p-0">
+                  <Table>
+                    <TableHeader>
+                      <TableRow className="hover:bg-transparent border-zinc-200 dark:border-zinc-800">
+                        <TableHead className="w-[40%] pl-4 text-muted-foreground">Drink</TableHead>
+                        <TableHead className="text-muted-foreground">Sodium</TableHead>
+                        <TableHead className="text-muted-foreground">Potassium</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      {[
+                        { name: "BodyArmor Flash I.V.", na: "530mg", k: "720mg" },
+                        { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg" },
+                        { name: "Gatorade (12oz)", na: "160mg", k: "50mg" },
+                        { name: "Powerade (12oz)", na: "160mg", k: "50mg" },
+                        { name: "Prime Hydration", na: "~10mg", k: "700mg" },
+                      ].map((item, i) => (
+                        <TableRow key={i} className="border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50">
+                          <TableCell className="font-medium pl-4">{item.name}</TableCell>
+                          <TableCell>{item.na}</TableCell>
+                          <TableCell>{item.k}</TableCell>
+                        </TableRow>
+                      ))}
+                    </TableBody>
+                  </Table>
                 </div>
               </div>
 
