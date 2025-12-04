@@ -7,6 +7,8 @@ import Founders from "@/components/Founders";
 import Distribution from "@/components/Distribution";
 import BusinessModel from "@/components/BusinessModel";
 import Closing from "@/components/Closing";
+import BrandTicker from "@/components/BrandTicker";
+import FloatingElements from "@/components/FloatingElements";
 import { motion, useScroll, useSpring } from "framer-motion";
 
 export default function Home() {
@@ -18,26 +20,36 @@ export default function Home() {
   });
 
   return (
-    <div className="min-h-screen bg-background text-foreground font-sans selection:bg-primary selection:text-black">
+    <div className="min-h-screen bg-background text-foreground font-sans selection:bg-primary selection:text-black overflow-x-hidden">
       {/* Progress Bar */}
       <motion.div
         className="fixed top-0 left-0 right-0 h-1.5 bg-primary z-50 origin-left"
         style={{ scaleX }}
       />
 
-      <main>
+      <main className="relative">
         <Hero />
-        <Opportunity />
-        <ProblemSolution />
+        <BrandTicker />
+        
+        <div className="relative">
+          <FloatingElements />
+          <Opportunity />
+          <ProblemSolution />
+        </div>
+        
         <Product />
-        <Impact />
+        
+        <div className="relative">
+          <Impact />
+        </div>
+        
         <Founders />
         <Distribution />
         <BusinessModel />
         <Closing />
       </main>
 
-      <footer className="py-8 bg-black text-zinc-500 text-center text-sm">
+      <footer className="py-8 bg-black text-zinc-500 text-center text-sm relative z-10">
         <p>© 2025 Yerdrink. More than a Mate.</p>
       </footer>
     </div>
