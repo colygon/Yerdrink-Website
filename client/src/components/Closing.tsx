@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import logo from "@assets/Untitled_(Logo)_copy_1764827133123.png";
 
 export default function Closing() {
   return (
@@ -16,7 +17,7 @@ export default function Closing() {
           STAY CHARGED FOR<br />WHATEVER'S NEXT.
         </motion.h2>
         
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12">
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12 mb-16">
           <Button size="lg" className="bg-black text-white hover:bg-black/80 text-xl px-10 py-8 rounded-full font-bold">
             Invest Now
           </Button>
@@ -24,6 +25,19 @@ export default function Closing() {
             Contact Founders
           </Button>
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.2 }}
+        >
+          <img 
+            src={logo} 
+            alt="Yerdrink Logo" 
+            className="w-64 md:w-80 mx-auto drop-shadow-lg"
+          />
+        </motion.div>
       </div>
     </section>
   );
