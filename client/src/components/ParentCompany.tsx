@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import illustration from "@assets/Screenshot_2025-12-03_at_7.20.41_PM_1764836478653.png";
+import illustration from "@assets/Untitled_design_(4)_copy_3_1764837000998.png";
 
 export default function ParentCompany() {
   return (
@@ -38,7 +38,7 @@ export default function ParentCompany() {
                 <img
                   src={illustration}
                   alt="Tom Adams Inc. Ingredients"
-                  className="w-full h-auto object-contain mix-blend-multiply brightness-125 contrast-110"
+                  className="w-full h-auto object-contain drop-shadow-xl hover:scale-105 transition-transform duration-500"
                 />
               </div>
             </motion.div>
