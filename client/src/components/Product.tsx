@@ -97,6 +97,40 @@ export default function Product() {
                 </div>
               </div>
 
+              {/* Caffeine Comparison Table */}
+              <div className="bg-zinc-50 dark:bg-zinc-900 rounded-2xl border border-border overflow-hidden">
+                <div className="p-4 bg-zinc-100 dark:bg-zinc-800/50 border-b border-border">
+                  <h3 className="font-display font-bold text-lg flex items-center gap-2">
+                    <span className="text-primary">⚡</span> CAFFEINE COMPARISON
+                  </h3>
+                </div>
+                <div className="p-4">
+                  <div className="space-y-3">
+                    {[
+                      { name: "Coffee (8oz)", amount: "95mg", width: "95%" },
+                      { name: "Yerdrink", amount: "90mg", width: "90%", highlight: true },
+                      { name: "Red Bull (8.4oz)", amount: "80mg", width: "80%" },
+                      { name: "Black Tea (8oz)", amount: "47mg", width: "47%" },
+                      { name: "Hojicha Tea (8oz)", amount: "8mg", width: "8%" },
+                    ].map((item, i) => (
+                      <div key={i} className={`flex items-center gap-4 text-sm ${item.highlight ? "font-bold" : "text-muted-foreground"}`}>
+                        <div className="w-32 shrink-0">{item.name}</div>
+                        <div className="flex-1 h-2 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                          <motion.div 
+                            initial={{ width: 0 }}
+                            whileInView={{ width: item.width }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 1, delay: 0.2 * i }}
+                            className={`h-full ${item.highlight ? "bg-primary" : "bg-zinc-400"}`}
+                          />
+                        </div>
+                        <div className="w-12 text-right shrink-0">{item.amount}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
               <div className="p-6 bg-primary/10 border border-primary/30 rounded-2xl">
                 <p className="font-bold text-lg italic">
                   "Organic energy that hits clean. Hydration that hits back. Electrolytes for the moment."
