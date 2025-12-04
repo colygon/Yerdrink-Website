@@ -21,8 +21,13 @@ export default function Closing() {
           <Button size="lg" className="bg-black text-white hover:bg-black/80 text-xl px-10 py-8 rounded-full font-bold">
             Invest Now
           </Button>
-          <Button size="lg" variant="outline" className="bg-transparent border-4 border-black text-black hover:bg-black/10 text-xl px-10 py-8 rounded-full font-bold">
-            Contact Founders
+          <Button 
+            size="lg" 
+            variant="outline" 
+            className="bg-transparent border-4 border-black text-black hover:bg-black/10 text-xl px-10 py-8 rounded-full font-bold"
+            onClick={() => window.open('https://linktr.ee/yerdrink', '_blank')}
+          >
+            Join Our Socials
           </Button>
         </div>
 
