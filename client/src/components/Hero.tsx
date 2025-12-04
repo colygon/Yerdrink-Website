@@ -1,57 +1,69 @@
 import { motion } from "framer-motion";
-import { ArrowDown, Zap, Droplets, Heart } from "lucide-react";
+import { ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBg from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
+import logo from "@assets/Untitled_(Logo)_1764825134418.png";
+import canImage from "@assets/YerDrink_CANWORKS_Template2024_12ozSTD_1_1764825134419.jpg";
 
 export default function Hero() {
   return (
-    <section className="relative h-screen min-h-[800px] flex items-center justify-center overflow-hidden bg-black text-white">
-      {/* Background Image */}
-      <div className="absolute inset-0 z-0">
-        <img 
-          src={heroBg} 
-          alt="Yerba Mate Splash" 
-          className="w-full h-full object-cover opacity-60"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-background" />
-      </div>
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#F3F0E6] text-[#1A3C28]">
+      
+      {/* Background Texture/Pattern could go here */}
+      <div className="absolute inset-0 z-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/paper.png')]"></div>
 
-      <div className="container relative z-10 px-4 text-center">
+      <div className="container relative z-10 px-4 text-center pt-20">
         <motion.div
-          initial={{ opacity: 0, y: 50 }}
+          initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
+          transition={{ duration: 1, ease: "easeOut" }}
+          className="flex flex-col items-center"
         >
-          <h2 className="text-primary text-xl md:text-2xl font-bold tracking-widest uppercase mb-4">
-            Organic Sparkling Yerba Mate
+          {/* Logo - Main Feature */}
+          <motion.div 
+            className="mb-8 md:mb-12 relative"
+            whileHover={{ scale: 1.02 }}
+            transition={{ duration: 0.3 }}
+          >
+            <img 
+              src={logo} 
+              alt="Yerdrink Logo" 
+              className="w-full max-w-[500px] md:max-w-[700px] mx-auto drop-shadow-sm"
+            />
+          </motion.div>
+
+          <h2 className="font-display text-3xl md:text-5xl lg:text-6xl text-[#1A3C28] mb-6 tracking-wide">
+            More Than A Mate
           </h2>
-          <h1 className="text-6xl md:text-8xl lg:text-9xl font-display font-black leading-tight text-white mb-6 drop-shadow-2xl">
-            MORE THAN<br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-lime-300 to-primary">A MATE</span>
-          </h1>
           
-          <p className="text-xl md:text-2xl text-gray-200 max-w-2xl mx-auto mb-10 font-light">
-            Hydration. Electrolytes. Clean Water Impact.
+          <p className="text-lg md:text-xl text-[#1A3C28]/80 max-w-2xl mx-auto mb-10 font-sans font-medium tracking-wide">
+            ORGANIC SPARKLING YERBA MATE • COCONUT WATER • LIME • ELECTROLYTES
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button size="lg" className="bg-primary text-black hover:bg-primary/90 text-lg px-8 py-6 rounded-full font-bold">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
+            <Button size="lg" className="bg-[#1A3C28] text-[#F3F0E6] hover:bg-[#1A3C28]/90 text-lg px-10 py-6 rounded-full font-bold shadow-lg transition-all hover:shadow-xl hover:-translate-y-1">
               Request Deck
             </Button>
-            <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/10 text-lg px-8 py-6 rounded-full font-bold">
+            <Button size="lg" variant="outline" className="border-[#1A3C28] text-[#1A3C28] hover:bg-[#1A3C28]/10 text-lg px-10 py-6 rounded-full font-bold">
               Taste the Future
             </Button>
           </div>
+          
+          {/* Hero Can Image - Floating */}
+          <motion.div 
+             initial={{ opacity: 0, y: 100 }}
+             animate={{ opacity: 1, y: 0 }}
+             transition={{ delay: 0.5, duration: 1 }}
+             className="relative z-10 w-full max-w-[280px] md:max-w-[320px] mx-auto -mb-32 md:-mb-48 pointer-events-none"
+          >
+             <img 
+              src={canImage} 
+              alt="Yerdrink Can" 
+              className="w-full drop-shadow-2xl rotate-3"
+             />
+          </motion.div>
+
         </motion.div>
       </div>
-
-      <motion.div 
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50"
-        animate={{ y: [0, 10, 0] }}
-        transition={{ repeat: Infinity, duration: 2 }}
-      >
-        <ArrowDown className="w-8 h-8" />
-      </motion.div>
     </section>
   );
 }
