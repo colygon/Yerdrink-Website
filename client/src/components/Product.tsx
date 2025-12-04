@@ -107,14 +107,14 @@ export default function Product() {
                 <div className="p-4">
                   <div className="space-y-3">
                     {[
-                      { name: "Coffee (8oz)", amount: "95mg", width: "95%" },
-                      { name: "Yerdrink", amount: "90mg", width: "90%", highlight: true },
-                      { name: "Red Bull (8.4oz)", amount: "80mg", width: "80%" },
-                      { name: "Black Tea (8oz)", amount: "47mg", width: "47%" },
-                      { name: "Hojicha Tea (8oz)", amount: "8mg", width: "8%" },
+                      { name: "Celsius (12 oz)", amount: "~200mg", width: "100%" },
+                      { name: "Guayakí / Yerba Madre (15.5 oz)", amount: "~150mg", width: "75%" },
+                      { name: "Red Bull (12 oz)", amount: "~114mg", width: "57%" },
+                      { name: "Yerdrink (12 oz)", amount: "90mg", width: "45%", highlight: true },
+                      { name: "Coffee (1 cup)", amount: "~80mg", width: "40%" },
                     ].map((item, i) => (
                       <div key={i} className={`flex items-center gap-4 text-sm ${item.highlight ? "font-bold" : "text-muted-foreground"}`}>
-                        <div className="w-32 shrink-0">{item.name}</div>
+                        <div className="w-1/2 md:w-64 shrink-0 truncate" title={item.name}>{item.name}</div>
                         <div className="flex-1 h-2 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden">
                           <motion.div 
                             initial={{ width: 0 }}
@@ -124,7 +124,7 @@ export default function Product() {
                             className={`h-full ${item.highlight ? "bg-primary" : "bg-zinc-400"}`}
                           />
                         </div>
-                        <div className="w-12 text-right shrink-0">{item.amount}</div>
+                        <div className="w-16 text-right shrink-0">{item.amount}</div>
                       </div>
                     ))}
                   </div>
