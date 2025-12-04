@@ -114,7 +114,7 @@ export default function Founders() {
                   className="w-full h-auto object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-300"
                 />
                 <div className="absolute -right-4 -top-4 bg-white dark:bg-zinc-800 px-4 py-2 rounded-full shadow-lg border border-border -rotate-12">
-                  <p className="font-display font-bold text-primary text-sm">Luna 🐾</p>
+                  <p className="font-display font-bold text-primary text-sm">The Luna 🐾</p>
                 </div>
               </div>
             </motion.div>
