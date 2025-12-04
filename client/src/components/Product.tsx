@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import canImage from "@assets/Untitled_design_(4)_copy_5_1764837644612.png";
 import nutritionLabel from "@assets/Screenshot_2025-12-03_at_7.22.22_PM_1764827567350.png";
-import saltImage from "@assets/generated_images/finely_ground_pink_himalayan_salt_and_white_mineral_powder_artistic_composition.png";
+import saltImage from "@assets/generated_images/pink_himalayan_salt_and_white_mineral_powder_artistic_composition.png";
 import {
   Dialog,
   DialogContent,
