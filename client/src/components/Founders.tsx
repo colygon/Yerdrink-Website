@@ -71,6 +71,7 @@ export default function Founders() {
               <li>• Former Liquid Death, Firestone Walker, Long Drink</li>
               <li>• Deep experience in scaling beverage brands</li>
               <li>• Lived values: Hard work & The Golden Rule</li>
+              <li>• Doggy Daddy to Luna the Marina's favorite bull dog</li>
             </ul>
           </motion.div>
 
