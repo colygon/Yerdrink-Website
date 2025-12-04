@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Moon, Sun, Music, Users, TrendingUp, Heart, ShieldCheck, Globe } from "lucide-react";
+import logo from "@assets/Untitled_(Logo)_copy_1764825943898.png";
 
 export default function CulturalShift() {
   return (
@@ -104,10 +105,15 @@ export default function CulturalShift() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mt-20 text-center"
+          className="mt-20 flex flex-col items-center gap-6 text-center"
         >
+          <img 
+            src={logo} 
+            alt="Yerdrink Logo" 
+            className="w-48 md:w-64 drop-shadow-lg"
+          />
           <p className="text-3xl md:text-5xl font-display font-black text-white leading-tight">
-            YERDRINK: NOT AN ALTERNATIVE — <br className="hidden md:block" />THE NEW NORM.
+            NOT AN ALTERNATIVE — <br className="hidden md:block" />IT'S THE NEW NORM.
           </p>
         </motion.div>
       </div>
