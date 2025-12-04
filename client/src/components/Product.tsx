@@ -135,7 +135,7 @@ export default function Product() {
 
               <div className="p-6 bg-primary/10 border border-primary/30 rounded-2xl">
                 <p className="font-bold text-lg italic">
-                  "Organic energy that hits clean. Hydration that hits back. Electrolytes for the moment."
+                  "Organic energy that hits clean. Hydration that hits back. Electrolytes for the moment. No jitters, just function."
                 </p>
               </div>
             </div>
