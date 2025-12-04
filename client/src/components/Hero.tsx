@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, Zap, Droplets, Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
+import logo from "@assets/Untitled_(Logo)_copy_1764825943898.png";
 
 export default function Hero() {
   return (
@@ -22,6 +23,11 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
+          <img 
+            src={logo} 
+            alt="Yerdrink Logo" 
+            className="w-64 md:w-80 mx-auto mb-8 drop-shadow-[0_0_15px_rgba(132,204,22,0.5)]"
+          />
           <h2 className="text-primary text-xl md:text-2xl font-bold tracking-widest uppercase mb-4">
             Organic Sparkling Yerba Mate
           </h2>
