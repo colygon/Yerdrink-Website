@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Moon, Sun, Music, Users } from "lucide-react";
+import { Moon, Sun, Music, Users, TrendingUp, Heart, ShieldCheck, Globe } from "lucide-react";
 
 export default function CulturalShift() {
   return (
@@ -17,53 +17,87 @@ export default function CulturalShift() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="space-y-8">
-            <div className="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-              <h3 className="text-xl font-bold mb-4 flex items-center gap-3">
-                <Moon className="text-purple-400" />
-                The Old Way
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+          
+          {/* Column 1: The Shift */}
+          <motion.div 
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="space-y-8"
+          >
+            <div className="p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-sm h-full">
+              <h3 className="text-3xl font-display font-bold mb-8 flex items-center gap-3 text-white">
+                <Users className="text-primary" />
+                Redefining Social
               </h3>
-              <p className="text-zinc-400 text-lg line-through decoration-red-500/50">
-                Alcohol + Recovery. Feeling worse tomorrow.
-              </p>
+              <ul className="space-y-6">
+                {[
+                  "Less alcohol consumption than prior generations",
+                  "Shift toward functional lift + clean ingredients",
+                  "Social experiences that enhance, not detract",
+                  "Energy that flows beyond you: drinks with purpose"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-4">
+                    <div className="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center shrink-0 mt-1">
+                      <div className="w-2 h-2 rounded-full bg-primary" />
+                    </div>
+                    <span className="text-lg text-zinc-300 font-medium leading-relaxed">{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-            
-            <motion.div 
-              whileHover={{ scale: 1.02 }}
-              className="p-8 rounded-2xl bg-gradient-to-r from-primary/20 to-secondary/20 border border-primary/50 backdrop-blur-md"
-            >
-              <h3 className="text-2xl font-bold mb-4 flex items-center gap-3 text-primary">
-                <Sun className="text-yellow-400" />
-                The New Way
-              </h3>
-              <p className="text-white text-xl font-bold">
-                Energy + Experience. Feeling better tomorrow.
-              </p>
-            </motion.div>
-          </div>
+          </motion.div>
 
-          <div className="grid grid-cols-2 gap-4">
-            {[
-              { icon: Users, text: "Social Connection", sub: "Without the hangover" },
-              { icon: Music, text: "Nightlife Ready", sub: "Stay charged all night" },
-              { icon: Sun, text: "Functional Lift", sub: "Clean ingredients" },
-              { icon: Moon, text: "Sparkling Alternative", sub: "Social signaling" }
-            ].map((item, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, scale: 0.8 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ delay: i * 0.1 }}
-                viewport={{ once: true }}
-                className="aspect-square rounded-3xl bg-white/5 border border-white/10 flex flex-col items-center justify-center text-center p-4 hover:bg-white/10 transition-colors"
-              >
-                <item.icon className="w-8 h-8 mb-4 text-primary" />
-                <h4 className="font-bold text-lg mb-2">{item.text}</h4>
-                <p className="text-sm text-zinc-400">{item.sub}</p>
-              </motion.div>
-            ))}
-          </div>
+          {/* Column 2: Why Now */}
+          <motion.div 
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="space-y-8"
+          >
+            <div className="p-8 rounded-3xl bg-gradient-to-br from-primary/10 to-transparent border border-primary/20 h-full relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 blur-3xl rounded-full pointer-events-none" />
+              
+              <h3 className="text-3xl font-display font-bold mb-8 flex items-center gap-3 text-white">
+                <TrendingUp className="text-secondary" />
+                Why Now
+              </h3>
+              
+              <div className="space-y-6">
+                <div className="flex gap-4">
+                  <div className="p-3 bg-zinc-800 rounded-xl shrink-0 h-fit">
+                    <ShieldCheck className="text-green-400 w-6 h-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-white text-lg mb-1">Health-Consciousness</h4>
+                    <p className="text-zinc-400">All-time high: younger consumers scrutinize ingredients + nutrition.</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="p-3 bg-zinc-800 rounded-xl shrink-0 h-fit">
+                    <TrendingUp className="text-blue-400 w-6 h-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-white text-lg mb-1">Market Growth</h4>
+                    <p className="text-zinc-400">Functional beverage growing double-digits; non-alcoholic outpacing alcohol.</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="p-3 bg-zinc-800 rounded-xl shrink-0 h-fit">
+                    <Heart className="text-red-400 w-6 h-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-white text-lg mb-1">Values-Driven</h4>
+                    <p className="text-zinc-400">Demand for mission-aligned brands: consumers prefer companies doing good.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+
         </div>
       </div>
     </section>
