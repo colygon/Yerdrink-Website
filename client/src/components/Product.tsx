@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import canImage from "@assets/Untitled_design_(4)_copy_5_1764837644612.png";
 import nutritionLabel from "@assets/Screenshot_2025-12-03_at_7.22.22_PM_1764827567350.png";
 import saltImage from "@assets/generated_images/pink_himalayan_salt_and_white_mineral_powder_artistic_composition.png";
+import sugarImage from "@assets/generated_images/demerara_sugar_and_erythritol_artistic_composition.png";
 import {
   Dialog,
   DialogContent,
@@ -57,6 +58,26 @@ export default function Product() {
                 <div className="absolute bottom-0 left-0 right-0 bg-black/60 backdrop-blur-sm p-4 text-center">
                   <p className="text-white font-bold text-sm tracking-wider">NATURE'S ELECTROLYTES</p>
                   <p className="text-white/80 text-xs">Pink Himalayan Salt • Magnesium • Potassium</p>
+                </div>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.5 }}
+              className="relative z-10 w-full max-w-sm mx-auto"
+            >
+              <div className="rounded-3xl overflow-hidden shadow-xl border-4 border-white dark:border-zinc-800 -rotate-2 hover:rotate-0 transition-transform duration-500">
+                <img 
+                  src={sugarImage} 
+                  alt="Organic Demerara Sugar & Erythritol" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-black/60 backdrop-blur-sm p-4 text-center">
+                  <p className="text-white font-bold text-sm tracking-wider">DIABETIC SAFE</p>
+                  <p className="text-white/80 text-xs">Organic Demerara • Erythritol</p>
                 </div>
               </div>
             </motion.div>
