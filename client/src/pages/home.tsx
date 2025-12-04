@@ -9,6 +9,11 @@ import BusinessModel from "@/components/BusinessModel";
 import Closing from "@/components/Closing";
 import BrandTicker from "@/components/BrandTicker";
 import FloatingElements from "@/components/FloatingElements";
+import TastePositioning from "@/components/TastePositioning";
+import CulturalShift from "@/components/CulturalShift";
+import MarketingStrategy from "@/components/MarketingStrategy";
+import Traction from "@/components/Traction";
+import Investment from "@/components/Investment";
 import { motion, useScroll, useSpring } from "framer-motion";
 
 export default function Home() {
@@ -38,14 +43,19 @@ export default function Home() {
         </div>
         
         <Product />
+        <TastePositioning />
+        <CulturalShift />
         
         <div className="relative">
           <Impact />
         </div>
         
         <Founders />
+        <Traction />
         <Distribution />
+        <MarketingStrategy />
         <BusinessModel />
+        <Investment />
         <Closing />
       </main>
 
