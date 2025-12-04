@@ -62,7 +62,7 @@ export default function Home() {
       </main>
 
       <footer className="py-8 bg-black text-zinc-500 text-center text-sm relative z-10">
-        <p>© 2025 Yerdrink. More than a Mate.</p>
+        <p>© 2025 Tom Adams Inc.</p>
       </footer>
     </div>
   );
