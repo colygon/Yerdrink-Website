@@ -22,7 +22,7 @@ export default function ParentCompany() {
               </h2>
               <div className="w-20 h-1 bg-primary mb-8 mx-auto md:mx-0" />
               <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed font-medium">
-                Tom Adams Inc. builds drinks that define new categories — functional products designed for modern culture, organic ingredients, bold flavor, and scalable innovation that performs in retail and real life.
+                Tom Adams Inc. is a CPG (consumer packaged goods) beverage innovation and brand-building company building drinks that define new categories — functional products designed for modern culture, organic ingredients, bold flavor, and scalable innovation that performs in retail and real life.
               </p>
             </motion.div>
 
