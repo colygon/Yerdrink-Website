@@ -38,7 +38,7 @@ export default function ParentCompany() {
                 <img
                   src={illustration}
                   alt="Tom Adams Inc. Ingredients"
-                  className="w-full h-auto object-contain drop-shadow-xl"
+                  className="w-full h-auto object-contain mix-blend-multiply brightness-125 contrast-110"
                 />
               </div>
             </motion.div>
