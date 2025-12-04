@@ -193,8 +193,9 @@ export default function Product() {
                   </h3>
                 </div>
                 <div className="p-0">
-                  <Table>
-                    <TableHeader>
+                  <div className="overflow-x-auto">
+                    <Table className="min-w-[600px]">
+                      <TableHeader>
                       <TableRow className="hover:bg-transparent border-zinc-200 dark:border-zinc-800">
                         <TableHead className="w-[30%] pl-4 text-muted-foreground">Drink</TableHead>
                         <TableHead className="text-muted-foreground">Organic</TableHead>
@@ -224,6 +225,7 @@ export default function Product() {
                       ))}
                     </TableBody>
                   </Table>
+                  </div>
                 </div>
               </div>
 
