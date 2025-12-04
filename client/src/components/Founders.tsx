@@ -50,7 +50,7 @@ export default function Founders() {
               <li>• 750+ cultural events produced since 2020</li>
               <li>• Built networks across music, nightlife & civic partners</li>
               <li>• Award Winner for philanthropy & diversity</li>
-              <li>• 15,000+ person email list with high engagement</li>
+              <li>• 12,000+ subscriber network with top-tier engagement and audience trust</li>
             </ul>
           </motion.div>
 
