@@ -1,0 +1,73 @@
+import { motion } from "framer-motion";
+import canImage from "@assets/generated_images/yerdrink_can_mockup_lime_flavor.png";
+
+export default function Product() {
+  return (
+    <section className="py-24 bg-background overflow-hidden">
+      <div className="container px-4 mx-auto">
+        <div className="flex flex-col lg:flex-row items-center gap-16">
+          
+          {/* Image Side */}
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.8, rotate: -10 }}
+            whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
+            transition={{ duration: 0.8, type: "spring" }}
+            viewport={{ once: true }}
+            className="flex-1 relative"
+          >
+            <div className="absolute inset-0 bg-primary/20 blur-[100px] rounded-full transform scale-75" />
+            <img 
+              src={canImage} 
+              alt="Yerdrink Lime Can" 
+              className="relative z-10 w-full max-w-md mx-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500"
+            />
+          </motion.div>
+
+          {/* Content Side */}
+          <motion.div 
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="flex-1 space-y-10"
+          >
+            <div>
+              <h2 className="text-5xl font-display font-bold mb-4">LIME SPARK</h2>
+              <p className="text-2xl text-muted-foreground">Bright lime-forward • Clean • Light Coconut Finish</p>
+            </div>
+
+            <div className="space-y-8">
+              <div className="grid grid-cols-2 gap-6">
+                <div className="p-6 bg-zinc-50 dark:bg-zinc-900 rounded-2xl border border-border">
+                  <h3 className="text-primary font-bold text-lg mb-1">BASE</h3>
+                  <p>Coconut Water + Lime + Yerba Mate</p>
+                </div>
+                <div className="p-6 bg-zinc-50 dark:bg-zinc-900 rounded-2xl border border-border">
+                  <h3 className="text-secondary font-bold text-lg mb-1">FUNCTION</h3>
+                  <p>Hydration + Energy + Electrolytes</p>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="font-display font-bold text-2xl mb-4">Use Cases</h3>
+                <div className="flex flex-wrap gap-3">
+                  {["Pre-Workout", "Mid-day Reset", "Nightlife", "Study Session", "The Morning After"].map((tag, i) => (
+                    <span key={i} className="px-4 py-2 rounded-full bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 font-medium text-sm">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="p-6 bg-primary/10 border border-primary/30 rounded-2xl">
+                <p className="font-bold text-lg italic">
+                  "Organic energy that hits clean. Hydration that hits back. Electrolytes for the moment."
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+        </div>
+      </div>
+    </section>
+  );
+}
