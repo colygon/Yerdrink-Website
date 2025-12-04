@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import impactImage from "@assets/Screenshot_2025-11-30_at_9.11.20_PM_1764826486964.png";
+import impactImage from "@assets/Untitled+design+(3)_1764826738982.webp";
 
 export default function Impact() {
   return (
