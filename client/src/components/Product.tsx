@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import canImage from "@assets/Untitled_design_(4)_copy_5_1764837644612.png";
 import nutritionLabel from "@assets/Screenshot_2025-12-03_at_7.22.22_PM_1764827567350.png";
-import saltImage from "@assets/generated_images/pink_himalayan_salt_and_white_mineral_powder_artistic_composition.png";
+import saltImage from "@assets/generated_images/finely_ground_pink_himalayan_salt_and_white_mineral_powder_artistic_composition.png";
 import {
   Dialog,
   DialogContent,
@@ -186,10 +186,10 @@ export default function Product() {
                     <TableBody>
                       {[
                         { name: "Yerdrink (12oz)", na: "10mg", k: "100mg", mg: "98mg", sugar: "5g", organic: "Yes", highlight: true },
-                        { name: "LMNT Packet", na: "1000mg", k: "200mg", mg: "60mg", sugar: "0g", organic: "No" },
                         { name: "BodyArmor Strawberry Banana (16oz)", na: "30mg", k: "680mg", mg: "75mg", sugar: "25g", organic: "No" },
-                        { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-", sugar: "11g", organic: "No" },
+                        { name: "LMNT Packet", na: "1000mg", k: "200mg", mg: "60mg", sugar: "0g", organic: "No" },
                         { name: "Gatorade Lemon-Lime (12oz)", na: "160mg", k: "50mg", mg: "0mg", sugar: "21g", organic: "No" },
+                        { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-", sugar: "11g", organic: "No" },
                         { name: "Powerade Mountain Berry Blast (12oz)", na: "240mg", k: "80mg", mg: "-", sugar: "21g", organic: "No" },
                       ].map((item, i) => (
                         <TableRow key={i} className={`border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 ${item.highlight ? "bg-primary/10 hover:bg-primary/20" : ""}`}>
