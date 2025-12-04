@@ -12,7 +12,10 @@ export default function CulturalShift() {
           className="mb-16 text-center"
         >
           <h2 className="text-4xl md:text-6xl font-display font-bold mb-6">THE CULTURAL SHIFT</h2>
-          <p className="text-2xl text-primary font-medium">
+          <p className="text-3xl md:text-5xl font-display font-black text-white mb-6 leading-tight">
+            "NOT AN ALTERNATIVE — <br className="hidden md:block" />THE NEW NORM."
+          </p>
+          <p className="text-xl text-primary font-medium">
             Gen Z & Millennials Are Redefining "Going Out"
           </p>
         </motion.div>
