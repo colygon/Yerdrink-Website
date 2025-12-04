@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 import { User } from "lucide-react";
+import adamImage from "@assets/stock_images/professional_creativ_d3036425.jpg";
+import thomasImage from "@assets/stock_images/professional_beverag_a932cd54.jpg";
 
 export default function Founders() {
   return (
@@ -22,14 +24,18 @@ export default function Founders() {
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="bg-background p-8 rounded-3xl border border-border shadow-sm"
+            className="bg-background p-8 rounded-3xl border border-border shadow-sm flex flex-col items-center md:items-start text-center md:text-left"
           >
-            <div className="w-24 h-24 bg-primary/20 rounded-full mb-6 flex items-center justify-center mx-auto md:mx-0">
-              <User className="w-10 h-10 text-primary-dark" />
+            <div className="w-32 h-32 rounded-full mb-6 overflow-hidden border-4 border-primary/20 mx-auto md:mx-0">
+              <img 
+                src={adamImage} 
+                alt="Adam Swig" 
+                className="w-full h-full object-cover"
+              />
             </div>
             <h3 className="text-3xl font-display font-bold mb-2">Adam Swig</h3>
             <p className="text-primary font-bold mb-6">Co-Founder</p>
-            <ul className="space-y-3 text-muted-foreground">
+            <ul className="space-y-3 text-muted-foreground text-left w-full">
               <li>• 750+ cultural events produced since 2020</li>
               <li>• Built networks across music, nightlife & civic partners</li>
               <li>• Award Winner for philanthropy & diversity</li>
@@ -42,14 +48,18 @@ export default function Founders() {
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="bg-background p-8 rounded-3xl border border-border shadow-sm"
+            className="bg-background p-8 rounded-3xl border border-border shadow-sm flex flex-col items-center md:items-start text-center md:text-left"
           >
-            <div className="w-24 h-24 bg-secondary/20 rounded-full mb-6 flex items-center justify-center mx-auto md:mx-0">
-              <User className="w-10 h-10 text-secondary-dark" />
+            <div className="w-32 h-32 rounded-full mb-6 overflow-hidden border-4 border-secondary/20 mx-auto md:mx-0">
+              <img 
+                src={thomasImage} 
+                alt="Thomas Munn" 
+                className="w-full h-full object-cover"
+              />
             </div>
             <h3 className="text-3xl font-display font-bold mb-2">Thomas Munn</h3>
             <p className="text-secondary font-bold mb-6">Co-Founder</p>
-            <ul className="space-y-3 text-muted-foreground">
+            <ul className="space-y-3 text-muted-foreground text-left w-full">
               <li>• 12+ years in the CPG business</li>
               <li>• Former Liquid Death, Firestone Walker, Long Drink</li>
               <li>• Deep experience in scaling beverage brands</li>
