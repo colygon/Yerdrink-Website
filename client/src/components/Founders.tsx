@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { User } from "lucide-react";
-import adamImage from "@assets/stock_images/professional_creativ_d3036425.jpg";
-import thomasImage from "@assets/stock_images/professional_beverag_a932cd54.jpg";
+import foundersImage from "@assets/IMG_7089_1764833854156.jpg";
 
 export default function Founders() {
   return (
@@ -11,10 +10,26 @@ export default function Founders() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-12"
         >
           <h2 className="text-4xl md:text-6xl font-display font-bold mb-4">BUILT BY COMMUNITY</h2>
           <p className="text-xl text-muted-foreground">Experienced operators with lived values.</p>
+        </motion.div>
+
+        {/* Group Photo */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="max-w-md mx-auto mb-16"
+        >
+          <div className="aspect-[3/4] rounded-3xl overflow-hidden shadow-xl border-4 border-white dark:border-zinc-800 rotate-2 hover:rotate-0 transition-transform duration-500">
+            <img 
+              src={foundersImage} 
+              alt="Adam and Thomas" 
+              className="w-full h-full object-cover"
+            />
+          </div>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
@@ -26,12 +41,8 @@ export default function Founders() {
             viewport={{ once: true }}
             className="bg-background p-8 rounded-3xl border border-border shadow-sm flex flex-col items-center md:items-start text-center md:text-left"
           >
-            <div className="w-32 h-32 rounded-full mb-6 overflow-hidden border-4 border-primary/20 mx-auto md:mx-0">
-              <img 
-                src={adamImage} 
-                alt="Adam Swig" 
-                className="w-full h-full object-cover"
-              />
+            <div className="w-16 h-16 bg-primary/20 rounded-full mb-6 flex items-center justify-center mx-auto md:mx-0">
+              <User className="w-8 h-8 text-primary-dark" />
             </div>
             <h3 className="text-3xl font-display font-bold mb-2">Adam Swig</h3>
             <p className="text-primary font-bold mb-6">Co-Founder</p>
@@ -50,12 +61,8 @@ export default function Founders() {
             viewport={{ once: true }}
             className="bg-background p-8 rounded-3xl border border-border shadow-sm flex flex-col items-center md:items-start text-center md:text-left"
           >
-            <div className="w-32 h-32 rounded-full mb-6 overflow-hidden border-4 border-secondary/20 mx-auto md:mx-0">
-              <img 
-                src={thomasImage} 
-                alt="Thomas Munn" 
-                className="w-full h-full object-cover"
-              />
+            <div className="w-16 h-16 bg-secondary/20 rounded-full mb-6 flex items-center justify-center mx-auto md:mx-0">
+              <User className="w-8 h-8 text-secondary-dark" />
             </div>
             <h3 className="text-3xl font-display font-bold mb-2">Thomas Munn</h3>
             <p className="text-secondary font-bold mb-6">Co-Founder</p>
