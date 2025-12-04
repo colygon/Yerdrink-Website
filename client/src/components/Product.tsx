@@ -156,22 +156,24 @@ export default function Product() {
                         <TableHead className="text-muted-foreground">Sodium</TableHead>
                         <TableHead className="text-muted-foreground">Potassium</TableHead>
                         <TableHead className="text-muted-foreground">Magnesium</TableHead>
+                        <TableHead className="text-muted-foreground">Sugar</TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
                       {[
-                        { name: "LMNT Packet", na: "1000mg", k: "200mg", mg: "60mg" },
-                        { name: "BodyArmor Flash I.V.", na: "530mg", k: "720mg", mg: "65mg" },
-                        { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-" },
-                        { name: "Gatorade (12oz)", na: "160mg", k: "50mg", mg: "-" },
-                        { name: "Powerade (12oz)", na: "160mg", k: "50mg", mg: "-" },
-                        { name: "Prime Hydration", na: "~10mg", k: "700mg", mg: "-" },
+                        { name: "LMNT Packet", na: "1000mg", k: "200mg", mg: "60mg", sugar: "0g" },
+                        { name: "BodyArmor Flash I.V.", na: "530mg", k: "720mg", mg: "65mg", sugar: "15g" },
+                        { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-", sugar: "11g" },
+                        { name: "Gatorade (12oz)", na: "160mg", k: "50mg", mg: "-", sugar: "21g" },
+                        { name: "Powerade (12oz)", na: "160mg", k: "50mg", mg: "-", sugar: "21g" },
+                        { name: "Prime Hydration", na: "~10mg", k: "700mg", mg: "-", sugar: "2g" },
                       ].map((item, i) => (
                         <TableRow key={i} className="border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50">
                           <TableCell className="font-medium pl-4">{item.name}</TableCell>
                           <TableCell>{item.na}</TableCell>
                           <TableCell>{item.k}</TableCell>
                           <TableCell>{item.mg}</TableCell>
+                          <TableCell>{item.sugar}</TableCell>
                         </TableRow>
                       ))}
                     </TableBody>
