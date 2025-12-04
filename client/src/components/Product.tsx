@@ -167,8 +167,6 @@ export default function Product() {
                         { name: "BodyArmor Flash I.V.", na: "530mg", k: "720mg", mg: "65mg", sugar: "15g", organic: "No" },
                         { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-", sugar: "11g", organic: "No" },
                         { name: "Gatorade (12oz)", na: "160mg", k: "50mg", mg: "-", sugar: "21g", organic: "No" },
-                        { name: "Powerade (12oz)", na: "160mg", k: "50mg", mg: "-", sugar: "21g", organic: "No" },
-                        { name: "Prime Hydration", na: "~10mg", k: "700mg", mg: "-", sugar: "2g", organic: "No" },
                       ].map((item, i) => (
                         <TableRow key={i} className={`border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 ${item.highlight ? "bg-primary/10 hover:bg-primary/20" : ""}`}>
                           <TableCell className={`font-medium pl-4 ${item.highlight ? "text-primary-dark font-bold" : ""}`}>{item.name}</TableCell>
