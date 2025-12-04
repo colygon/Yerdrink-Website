@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import Opportunity from "@/components/Opportunity";
+import MarketBreakouts from "@/components/MarketBreakouts";
 import ProblemSolution from "@/components/ProblemSolution";
 import Product from "@/components/Product";
 import Impact from "@/components/Impact";
@@ -39,6 +40,7 @@ export default function Home() {
         <div className="relative">
           <FloatingElements />
           <Opportunity />
+          <MarketBreakouts />
           <ProblemSolution />
         </div>
         
