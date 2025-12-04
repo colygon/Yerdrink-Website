@@ -11,6 +11,7 @@ import Closing from "@/components/Closing";
 import BrandTicker from "@/components/BrandTicker";
 import FloatingElements from "@/components/FloatingElements";
 import TastePositioning from "@/components/TastePositioning";
+import HowToEnjoy from "@/components/HowToEnjoy";
 import CulturalShift from "@/components/CulturalShift";
 import MarketingStrategy from "@/components/MarketingStrategy";
 import Traction from "@/components/Traction";
@@ -46,6 +47,7 @@ export default function Home() {
         
         <Product />
         <TastePositioning />
+        <HowToEnjoy />
         <CulturalShift />
         
         <div className="relative">
