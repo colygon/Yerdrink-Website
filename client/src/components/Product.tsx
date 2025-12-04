@@ -31,8 +31,11 @@ export default function Product() {
             className="flex-1 space-y-10"
           >
             <div>
-              <h2 className="text-5xl font-display font-bold mb-4">LIME SPARK</h2>
-              <p className="text-2xl text-muted-foreground">Bright lime-forward • Clean • Light Coconut Finish</p>
+              <div className="inline-block px-4 py-1 bg-primary/10 text-primary-dark font-bold rounded-full text-sm mb-4 tracking-wider border border-primary/20">
+                PREMIUM DESIGN
+              </div>
+              <h2 className="text-5xl font-display font-bold mb-4">THE CAN</h2>
+              <p className="text-2xl text-muted-foreground">Bold, vintage-inspired design with modern energy. Unmistakable brand presence on a premium cream-colored aluminum canvas.</p>
             </div>
 
             <div className="space-y-8">

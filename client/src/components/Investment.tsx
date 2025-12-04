@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, PieChart } from "lucide-react";
+import { ArrowRight, PieChart, Rocket } from "lucide-react";
 
 export default function Investment() {
   return (
@@ -15,7 +15,7 @@ export default function Investment() {
             viewport={{ once: true }}
             className="inline-block px-6 py-2 rounded-full border border-primary/50 bg-primary/10 text-primary font-bold tracking-widest uppercase mb-8"
           >
-            Investment Opportunity
+            The Raise
           </motion.div>
           <h2 className="text-5xl md:text-8xl font-display font-black mb-6">
             $500K - $2M
@@ -31,11 +31,10 @@ export default function Investment() {
             </h3>
             <ul className="space-y-4">
               {[
-                "Co-packing + First Production Run",
-                "Branding + Packaging Refinement",
-                "Retail Pilots + Samplings",
-                "Sales Hires + Early Scale Staff",
-                "General Operating + Biz Dev"
+                "Co-packing + first production run",
+                "Branding, packaging, creative",
+                "Retail pilots + experiential sampling",
+                "Sales hires + early-stage team"
               ].map((item, i) => (
                 <li key={i} className="flex items-center gap-3 text-lg text-zinc-300">
                   <span className="w-2 h-2 bg-primary rounded-full" />
@@ -45,22 +44,28 @@ export default function Investment() {
             </ul>
           </div>
 
-          <div className="bg-white text-black p-8 rounded-3xl border border-white/10 flex flex-col justify-center">
-            <h3 className="text-2xl font-display font-bold mb-6">Investor Tiers</h3>
-            <div className="space-y-6">
-              <div className="border-b border-black/10 pb-4">
-                <span className="block text-sm font-bold text-zinc-500 uppercase tracking-wider mb-1">Friends & Impact Angels</span>
-                <span className="text-3xl font-black">$5K - $10K</span>
-              </div>
-              <div className="border-b border-black/10 pb-4">
-                <span className="block text-sm font-bold text-zinc-500 uppercase tracking-wider mb-1">Early Believers</span>
-                <span className="text-3xl font-black">$25K - $100K</span>
-              </div>
-              <div>
-                <span className="block text-sm font-bold text-zinc-500 uppercase tracking-wider mb-1">Strategic Angels</span>
-                <span className="text-3xl font-black">$250K+</span>
-              </div>
+          <div className="bg-white text-black p-8 rounded-3xl border border-white/10 flex flex-col justify-center relative overflow-hidden">
+            <div className="relative z-10">
+              <h3 className="text-2xl font-display font-bold mb-6 flex items-center gap-3">
+                <Rocket className="text-black" />
+                Vision: 3-Year Roadmap
+              </h3>
+              <ul className="space-y-4">
+                {[
+                  "National retail presence + category leadership",
+                  "10–100M cans annually, measurable impact",
+                  "Recognized as the beverage that proves energy can hydrate",
+                  "Successful exit or sustainable scale"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-3 text-lg font-medium">
+                    <span className="w-5 h-5 rounded-full bg-black text-white flex items-center justify-center text-xs shrink-0 mt-1">{i + 1}</span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
+            {/* Decorative background element */}
+            <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-primary/20 rounded-full blur-3xl"></div>
           </div>
         </div>
       </div>
