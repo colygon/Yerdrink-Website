@@ -152,23 +152,26 @@ export default function Product() {
                   <Table>
                     <TableHeader>
                       <TableRow className="hover:bg-transparent border-zinc-200 dark:border-zinc-800">
-                        <TableHead className="w-[40%] pl-4 text-muted-foreground">Drink</TableHead>
+                        <TableHead className="w-[35%] pl-4 text-muted-foreground">Drink</TableHead>
                         <TableHead className="text-muted-foreground">Sodium</TableHead>
                         <TableHead className="text-muted-foreground">Potassium</TableHead>
+                        <TableHead className="text-muted-foreground">Magnesium</TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
                       {[
-                        { name: "BodyArmor Flash I.V.", na: "530mg", k: "720mg" },
-                        { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg" },
-                        { name: "Gatorade (12oz)", na: "160mg", k: "50mg" },
-                        { name: "Powerade (12oz)", na: "160mg", k: "50mg" },
-                        { name: "Prime Hydration", na: "~10mg", k: "700mg" },
+                        { name: "LMNT Packet", na: "1000mg", k: "200mg", mg: "60mg" },
+                        { name: "BodyArmor Flash I.V.", na: "530mg", k: "720mg", mg: "65mg" },
+                        { name: "Liquid I.V. (16oz)", na: "500mg", k: "370mg", mg: "-" },
+                        { name: "Gatorade (12oz)", na: "160mg", k: "50mg", mg: "-" },
+                        { name: "Powerade (12oz)", na: "160mg", k: "50mg", mg: "-" },
+                        { name: "Prime Hydration", na: "~10mg", k: "700mg", mg: "-" },
                       ].map((item, i) => (
                         <TableRow key={i} className="border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50">
                           <TableCell className="font-medium pl-4">{item.name}</TableCell>
                           <TableCell>{item.na}</TableCell>
                           <TableCell>{item.k}</TableCell>
+                          <TableCell>{item.mg}</TableCell>
                         </TableRow>
                       ))}
                     </TableBody>
