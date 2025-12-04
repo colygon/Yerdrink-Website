@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import canImage from "@assets/Untitled_design_(4)_copy_5_1764837644612.png";
 import nutritionLabel from "@assets/Screenshot_2025-12-03_at_7.22.22_PM_1764827567350.png";
+import saltImage from "@assets/generated_images/pink_himalayan_salt_and_white_mineral_powder_artistic_composition.png";
 import {
   Dialog,
   DialogContent,
@@ -24,20 +25,42 @@ export default function Product() {
         <div className="flex flex-col lg:flex-row items-center gap-16">
           
           {/* Image Side */}
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.8, rotate: -10 }}
-            whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
-            transition={{ duration: 0.8, type: "spring" }}
-            viewport={{ once: true }}
-            className="flex-1 relative"
-          >
-            <div className="absolute inset-0 bg-primary/20 blur-[100px] rounded-full transform scale-75" />
-            <img 
-              src={canImage} 
-              alt="Yerdrink Lime Can" 
-              className="relative z-10 w-full max-w-md mx-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500"
-            />
-          </motion.div>
+          <div className="flex-1 flex flex-col gap-12">
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.8, rotate: -10 }}
+              whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
+              transition={{ duration: 0.8, type: "spring" }}
+              viewport={{ once: true }}
+              className="relative"
+            >
+              <div className="absolute inset-0 bg-primary/20 blur-[100px] rounded-full transform scale-75" />
+              <img 
+                src={canImage} 
+                alt="Yerdrink Lime Can" 
+                className="relative z-10 w-full max-w-md mx-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500"
+              />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              className="relative z-10 w-full max-w-sm mx-auto"
+            >
+              <div className="rounded-3xl overflow-hidden shadow-xl border-4 border-white dark:border-zinc-800 rotate-3 hover:rotate-0 transition-transform duration-500">
+                <img 
+                  src={saltImage} 
+                  alt="Pink Himalayan Salt & Minerals" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-black/60 backdrop-blur-sm p-4 text-center">
+                  <p className="text-white font-bold text-sm tracking-wider">NATURE'S ELECTROLYTES</p>
+                  <p className="text-white/80 text-xs">Pink Himalayan Salt • Magnesium • Potassium</p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
 
           {/* Content Side */}
           <motion.div 
