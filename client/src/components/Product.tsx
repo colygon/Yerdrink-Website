@@ -153,11 +153,11 @@ export default function Product() {
                     <TableHeader>
                       <TableRow className="hover:bg-transparent border-zinc-200 dark:border-zinc-800">
                         <TableHead className="w-[30%] pl-4 text-muted-foreground">Drink</TableHead>
+                        <TableHead className="text-muted-foreground">Organic</TableHead>
                         <TableHead className="text-muted-foreground">Sodium</TableHead>
                         <TableHead className="text-muted-foreground">Potassium</TableHead>
                         <TableHead className="text-muted-foreground">Magnesium</TableHead>
                         <TableHead className="text-muted-foreground">Sugar</TableHead>
-                        <TableHead className="text-muted-foreground">Organic</TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
@@ -171,11 +171,11 @@ export default function Product() {
                       ].map((item, i) => (
                         <TableRow key={i} className={`border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 ${item.highlight ? "bg-primary/10 hover:bg-primary/20" : ""}`}>
                           <TableCell className={`font-medium pl-4 ${item.highlight ? "text-primary-dark font-bold" : ""}`}>{item.name}</TableCell>
+                          <TableCell className={item.organic === "Yes" ? "text-green-600 font-bold" : "text-muted-foreground"}>{item.organic}</TableCell>
                           <TableCell>{item.na}</TableCell>
                           <TableCell>{item.k}</TableCell>
                           <TableCell>{item.mg}</TableCell>
                           <TableCell>{item.sugar}</TableCell>
-                          <TableCell className={item.organic === "Yes" ? "text-green-600 font-bold" : "text-muted-foreground"}>{item.organic}</TableCell>
                         </TableRow>
                       ))}
                     </TableBody>
