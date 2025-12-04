@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import canImage from "@assets/generated_images/yerdrink_can_mockup_lime_flavor.png";
+import canImage from "@assets/YerDrink_CANWORKS_Template2024_12ozSTD_1_1764825908731.jpg";
 
 export default function Product() {
   return (
