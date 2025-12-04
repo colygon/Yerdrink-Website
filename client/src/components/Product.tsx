@@ -1,5 +1,13 @@
 import { motion } from "framer-motion";
 import canImage from "@assets/YerDrink_CANWORKS_Template2024_12ozSTD_1_1764825908731.jpg";
+import nutritionLabel from "@assets/Screenshot_2025-12-03_at_7.22.22_PM_1764827567350.png";
+import {
+  Dialog,
+  DialogContent,
+  DialogTrigger,
+} from "@/components/ui/dialog";
+import { Button } from "@/components/ui/button";
+import { Eye } from "lucide-react";
 
 export default function Product() {
   return (
@@ -47,6 +55,34 @@ export default function Product() {
                 <div className="p-6 bg-zinc-50 dark:bg-zinc-900 rounded-2xl border border-border">
                   <h3 className="text-secondary font-bold text-lg mb-1">FUNCTION</h3>
                   <p>Hydration + Energy + Electrolytes</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-6">
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <Button variant="outline" className="h-auto py-4 px-6 text-lg rounded-xl border-2 hover:bg-zinc-50 gap-3">
+                      <Eye className="w-5 h-5" />
+                      View Nutrition Facts
+                    </Button>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-md p-0 overflow-hidden bg-transparent border-none shadow-none">
+                     <img 
+                      src={nutritionLabel} 
+                      alt="Nutrition Facts" 
+                      className="w-full rounded-2xl shadow-2xl border-4 border-white"
+                    />
+                  </DialogContent>
+                </Dialog>
+                
+                <div className="flex flex-col">
+                  <span className="text-3xl font-display font-bold text-primary">30</span>
+                  <span className="text-sm font-bold text-muted-foreground uppercase tracking-wider">Calories</span>
+                </div>
+                <div className="w-px h-12 bg-border" />
+                <div className="flex flex-col">
+                  <span className="text-3xl font-display font-bold text-secondary">5g</span>
+                  <span className="text-sm font-bold text-muted-foreground uppercase tracking-wider">Sugar</span>
                 </div>
               </div>
 
