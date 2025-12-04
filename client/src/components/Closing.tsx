@@ -18,8 +18,12 @@ export default function Closing() {
         </motion.h2>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12 mb-16">
-          <Button size="lg" className="bg-black text-white hover:bg-black/80 text-xl px-10 py-8 rounded-full font-bold">
-            Invest Now
+          <Button 
+            size="lg" 
+            className="bg-black text-white hover:bg-black/80 text-xl px-10 py-8 rounded-full font-bold"
+            onClick={() => window.location.href = 'mailto:adam@yerdrink.com,thomas@yerdrink.com'}
+          >
+            Contact Us
           </Button>
           <Button 
             size="lg" 
