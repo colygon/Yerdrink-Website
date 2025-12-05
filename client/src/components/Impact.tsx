@@ -39,7 +39,7 @@ export default function Impact() {
             
             <div className="pt-8">
               <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90">
-                HYDRATE YOURSELF, HYDRATE OTHERS
+                HYDRATE YOURSELF - HYDRATE OTHERS
               </p>
             </div>
           </motion.div>
