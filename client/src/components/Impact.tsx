@@ -38,14 +38,14 @@ export default function Impact() {
               </div>
             </div>
             
-            <div className="pt-8 flex flex-col items-center justify-center gap-4">
+            <div className="pt-8 flex flex-col items-center justify-center gap-0">
               <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90">
                 HYDRATE YOURSELF
               </p>
               <img 
                 src={arrowIcon} 
                 alt="Arrow Icon" 
-                className="w-12 h-12"
+                className="w-24 h-24 my-[-8px]"
               />
               <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90">
                 HYDRATE OTHERS
