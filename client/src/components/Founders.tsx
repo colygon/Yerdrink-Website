@@ -52,7 +52,7 @@ export default function Founders() {
               <ul className="space-y-3 text-muted-foreground text-left w-full">
                 <li>• 750+ cultural events produced since 2020</li>
                 <li>• Super Connector: Built networks across music, nightlife & civic partners</li>
-                <li>• Award Winner for philanthropy & diversity</li>
+                <li>• Award Winner for philanthropy & diversity through his non profit Value Culture <a href="https://www.valueculture.org" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">www.valueculture.org</a></li>
                 <li>• 25,000+ subscriber network with top-tier engagement and audience trust</li>
                 <li>• Fun fact: Willie Mays was one of Adam’s closest friends (and greatest mentors)</li>
               </ul>
