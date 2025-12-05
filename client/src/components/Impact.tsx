@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import impactImage from "@assets/Untitled+design+(3)_1764826738982.webp";
-import arrowIcon from "@assets/(↔)_1764921360877.png";
+import arrowIcon from "@assets/(↔)_1764921460277.png";
 
 export default function Impact() {
   return (
@@ -45,7 +45,7 @@ export default function Impact() {
               <img 
                 src={arrowIcon} 
                 alt="Arrow Icon" 
-                className="w-12 h-12 invert brightness-0"
+                className="w-12 h-12"
               />
               <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90">
                 HYDRATE OTHERS
