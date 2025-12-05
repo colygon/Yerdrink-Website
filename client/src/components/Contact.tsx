@@ -32,7 +32,7 @@ export default function Contact() {
                   viewport={{ once: true }}
                   className="text-4xl md:text-5xl font-display font-bold mb-6 text-white leading-tight"
                 >
-                  PARTNER WITH<br/><span className="text-primary">THE NEW NORM</span>
+                  PARTNER WITH<br/><span className="text-primary">THE FUTURE OF FUNCTIONAL</span>
                 </motion.h2>
                 <p className="text-zinc-300 text-lg mb-8 leading-relaxed">
                   We're building something special. Whether you're an investor, distributor, or just a fan, we want to hear from you.
