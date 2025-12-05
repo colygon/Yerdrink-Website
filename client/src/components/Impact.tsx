@@ -36,6 +36,12 @@ export default function Impact() {
                 <p className="text-blue-200">Transparent impact tracking and reporting.</p>
               </div>
             </div>
+            
+            <div className="pt-8">
+              <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90">
+                HYDRATE YOURSELF, HYDRATE OTHERS
+              </p>
+            </div>
           </motion.div>
 
           <motion.div 
