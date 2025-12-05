@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { motion } from "framer-motion";
+import logo from "@assets/Untitled_(Logo)_copy_1764825943898.png";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -29,29 +30,28 @@ export default function Navbar() {
     >
       <div className="container px-4 mx-auto flex justify-between items-center">
         <div 
-          className="cursor-pointer text-2xl font-display font-black tracking-tighter italic" 
+          className="cursor-pointer" 
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         >
-          <span className="text-white">VIBE</span>
-          <span className="text-primary">CODE</span>
-        </div>
-
-        <div className="hidden md:flex items-center gap-8">
-          {["About", "Tour", "Training", "Contact"].map((item) => (
-            <a 
-              key={item}
-              href={`#${item.toLowerCase()}`}
-              className="text-sm font-bold uppercase tracking-widest text-white/70 hover:text-primary transition-colors"
-            >
-              {item}
-            </a>
-          ))}
+          <img 
+            src={logo} 
+            alt="Yerdrink Logo" 
+            className={`transition-all duration-300 ${
+              scrolled ? "w-32" : "w-40"
+            } drop-shadow-[0_0_10px_rgba(132,204,22,0.3)]`}
+          />
         </div>
 
         <Button 
-          className="bg-primary text-white hover:bg-primary/90 rounded-full font-bold px-6"
+          variant={scrolled ? "default" : "outline"}
+          className={`${
+            scrolled 
+              ? "bg-primary text-black hover:bg-primary/90" 
+              : "bg-transparent border-2 border-white text-white hover:bg-white/10"
+          } rounded-full font-bold px-6 transition-all duration-300`}
+          onClick={() => window.location.href = 'mailto:adam@yerdrink.com,thomas@yerdrink.com'}
         >
-          GET TICKETS
+          Contact Us
         </Button>
       </div>
     </nav>
