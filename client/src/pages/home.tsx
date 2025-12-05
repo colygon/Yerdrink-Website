@@ -17,6 +17,7 @@ import CulturalShift from "@/components/CulturalShift";
 import MarketingStrategy from "@/components/MarketingStrategy";
 import Traction from "@/components/Traction";
 import Investment from "@/components/Investment";
+import Contact from "@/components/Contact";
 import Navbar from "@/components/Navbar";
 import { motion, useScroll, useSpring } from "framer-motion";
 
@@ -65,6 +66,7 @@ export default function Home() {
         <MarketingStrategy />
         <BusinessModel />
         <Investment />
+        <Contact />
         <Closing />
       </main>
 
