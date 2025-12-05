@@ -38,7 +38,7 @@ export default function Impact() {
             </div>
             
             <div className="pt-8">
-              <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90">
+              <p className="text-xl md:text-3xl font-display font-black italic tracking-wide text-white/90 whitespace-nowrap">
                 HYDRATE YOURSELF ↔ HYDRATE OTHERS
               </p>
             </div>
