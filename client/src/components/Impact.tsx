@@ -36,12 +36,6 @@ export default function Impact() {
                 <p className="text-blue-200">Transparent impact tracking and reporting.</p>
               </div>
             </div>
-            
-            <div className="pt-8">
-              <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90">
-                HYDRATE YOURSELF ↔ HYDRATE OTHERS
-              </p>
-            </div>
           </motion.div>
 
           <motion.div 
@@ -52,6 +46,12 @@ export default function Impact() {
           >
             <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20 rotate-2 hover:rotate-0 transition-transform duration-500">
               <img src={impactImage} alt="Clean Water Impact" className="w-full h-auto" />
+            </div>
+            
+            <div className="pt-8 text-center">
+              <p className="text-2xl md:text-3xl font-display font-black italic tracking-wide text-white/90 whitespace-nowrap">
+                HYDRATE YOURSELF ↔ HYDRATE OTHERS
+              </p>
             </div>
           </motion.div>
 
