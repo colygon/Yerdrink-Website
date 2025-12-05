@@ -20,7 +20,7 @@ export default function MarketBreakouts() {
     {
       name: "Liquid Death",
       desc: "Canned water",
-      val: "$1B Valuation",
+      val: "$1B+ Valuation",
       year: "Est.",
       color: "bg-black text-white border-white/20"
     }
