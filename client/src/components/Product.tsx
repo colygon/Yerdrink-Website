@@ -26,7 +26,7 @@ export default function Product() {
         <div className="flex flex-col lg:flex-row items-center gap-16">
           
           {/* Image Side */}
-          <div className="flex-1 flex flex-col gap-12">
+          <div className="flex-1 flex flex-col gap-12 w-full">
             <motion.div 
               initial={{ opacity: 0, scale: 0.8, rotate: -10 }}
               whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
@@ -88,18 +88,18 @@ export default function Product() {
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="flex-1 space-y-10"
+            className="flex-1 space-y-10 w-full"
           >
             <div>
               <div className="inline-block px-4 py-1 bg-primary/10 text-primary-dark font-bold rounded-full text-sm mb-4 tracking-wider border border-primary/20">
                 PREMIUM DESIGN
               </div>
               <h2 className="text-5xl font-display font-bold mb-4">THE CAN</h2>
-              <p className="text-2xl text-muted-foreground">Bold, vintage-inspired design with modern energy. Unmistakable brand presence on a premium cream-colored aluminum canvas.</p>
+              <p className="text-xl md:text-2xl text-muted-foreground">Bold, vintage-inspired design with modern energy. Unmistakable brand presence on a premium cream-colored aluminum canvas.</p>
             </div>
 
             <div className="space-y-8">
-              <div className="grid grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="p-6 bg-zinc-50 dark:bg-zinc-900 rounded-2xl border border-border">
                   <h3 className="text-primary font-bold text-lg mb-1">BASE</h3>
                   <p>Coconut Water + Lime + Yerba Mate</p>
@@ -168,7 +168,7 @@ export default function Product() {
                       { name: "Hojicha Tea (1 cup/8oz)", amount: "~8mg", width: "4%" },
                     ].map((item, i) => (
                       <div key={i} className={`flex items-center gap-4 text-sm ${item.highlight ? "font-bold" : "text-muted-foreground"}`}>
-                        <div className="w-1/2 md:w-64 shrink-0 truncate" title={item.name}>{item.name}</div>
+                        <div className="w-[35%] md:w-64 shrink-0 truncate" title={item.name}>{item.name}</div>
                         <div className="flex-1 h-2 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden">
                           <motion.div 
                             initial={{ width: 0 }}
@@ -193,7 +193,7 @@ export default function Product() {
                   </h3>
                 </div>
                 <div className="p-0">
-                  <div className="overflow-x-auto">
+                  <div className="overflow-x-auto w-full pb-2">
                     <Table className="min-w-[600px]">
                       <TableHeader>
                       <TableRow className="hover:bg-transparent border-zinc-200 dark:border-zinc-800">
