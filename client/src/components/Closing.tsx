@@ -1,11 +1,22 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/Untitled_(Logo)_copy_1764827133123.png";
+import closingVideo from "@assets/generated_videos/can_pouring_gold_liquid_into_glass_with_ice.mp4";
 
 export default function Closing() {
   return (
-    <section className="py-32 bg-primary text-black text-center relative overflow-hidden">
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+    <section className="py-32 bg-black text-white text-center relative overflow-hidden">
+      <div className="absolute inset-0 z-0">
+        <video 
+          src={closingVideo} 
+          autoPlay 
+          loop 
+          muted 
+          playsInline
+          className="w-full h-full object-cover opacity-60"
+        />
+        <div className="absolute inset-0 bg-black/40" />
+      </div>
       
       <div className="container px-4 mx-auto relative z-10">
         <motion.h2 
