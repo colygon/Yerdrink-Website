@@ -31,15 +31,14 @@ export default function Closing() {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12 mb-16">
           <Button 
             size="lg" 
-            className="bg-black text-white hover:bg-black/80 text-xl px-10 py-8 rounded-full font-bold"
+            className="bg-primary text-black hover:bg-primary/90 text-xl px-10 py-8 rounded-full font-bold"
             onClick={() => window.location.href = 'mailto:adam@yerdrink.com,thomas@yerdrink.com'}
           >
             Contact Us
           </Button>
           <Button 
             size="lg" 
-            variant="outline" 
-            className="bg-transparent border-4 border-black text-black hover:bg-black/10 text-xl px-10 py-8 rounded-full font-bold"
+            className="bg-white text-black hover:bg-white/90 text-xl px-10 py-8 rounded-full font-bold"
             onClick={() => window.open('https://linktr.ee/yerdrink', '_blank')}
           >
             Join Our Socials
