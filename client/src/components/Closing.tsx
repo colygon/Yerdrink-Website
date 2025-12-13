@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/Untitled_(Logo)_copy_1764827133123.png";
 import closingVideo from "@assets/generated_videos/cream_yerdrink_can_pouring_yellow_liquid.mp4";
-import posterImage from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
+import posterImage from "@assets/lighter_golden_cocktail_with_minimal_ice_showing_full_glass_1765664572466.png";
 
 export default function Closing() {
   return (
