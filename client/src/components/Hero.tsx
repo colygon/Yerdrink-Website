@@ -2,19 +2,23 @@ import { motion } from "framer-motion";
 import { ArrowDown, Zap, Droplets, Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
+import heroVideo from "@assets/generated_videos/can_pouring_gold_liquid_into_glass_with_ice.mp4";
 import logo from "@assets/Untitled_(Logo)_copy_1764825943898.png";
 
 export default function Hero() {
   return (
     <section className="relative h-screen min-h-[800px] flex items-center justify-center overflow-hidden bg-black text-white">
-      {/* Background Image */}
+      {/* Background Video */}
       <div className="absolute inset-0 z-0">
-        <img 
-          src={heroBg} 
-          alt="Yerba Mate Splash" 
+        <video 
+          src={heroVideo} 
+          autoPlay 
+          loop 
+          muted 
+          playsInline
           className="w-full h-full object-cover opacity-60"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-background" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/20 to-background" />
       </div>
 
       <div className="container relative z-10 px-4 text-center">
