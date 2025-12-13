@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/Untitled_(Logo)_copy_1764827133123.png";
 import closingVideo from "@assets/generated_videos/cream_yerdrink_can_pouring_yellow_liquid.mp4";
+import posterImage from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
 
 export default function Closing() {
   return (
@@ -13,6 +14,7 @@ export default function Closing() {
           loop 
           muted 
           playsInline
+          poster={posterImage}
           className="w-full h-full object-cover opacity-60"
         />
         <div className="absolute inset-0 bg-black/40" />
