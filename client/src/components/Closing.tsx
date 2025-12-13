@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/Untitled_(Logo)_copy_1764827133123.png";
-import closingVideo from "@assets/generated_videos/can_pouring_pale_straw_yellow_liquid.mp4";
+import closingVideo from "@assets/generated_videos/cream_yerdrink_can_pouring_yellow_liquid.mp4";
 
 export default function Closing() {
   return (
