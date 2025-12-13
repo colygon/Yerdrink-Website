@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/Untitled_(Logo)_copy_1764827133123.png";
-import closingVideo from "@assets/generated_videos/can_pouring_gold_liquid_into_glass_with_ice.mp4";
+import closingVideo from "@assets/generated_videos/can_pouring_light_bright_gold_liquid.mp4";
 
 export default function Closing() {
   return (
