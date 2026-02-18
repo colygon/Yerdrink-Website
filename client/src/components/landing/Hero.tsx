@@ -40,7 +40,7 @@ export default function Hero() {
             </h2>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-black leading-[0.9] text-white mb-6 drop-shadow-2xl">
               MORE THAN<br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-lime-300 to-primary">A MATE</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-amber-400 to-primary">A MATE</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
               Organic sparkling yerba mate infused with coconut water and electrolytes. Hydrate yourself while building clean water wells for others.
@@ -49,7 +49,7 @@ export default function Hero() {
             <div className="hidden lg:flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
               <Button 
                 size="lg"
-                className="w-full sm:w-auto bg-gradient-to-r from-primary to-lime-500 hover:from-primary/90 hover:to-lime-500/90 text-black font-black uppercase tracking-wider text-base h-14 px-8 rounded-full shadow-[0_0_20px_rgba(132,204,22,0.4)] transition-all hover:scale-105"
+                className="w-full sm:w-auto bg-gradient-to-r from-primary to-amber-500 hover:from-primary/90 hover:to-amber-500/90 text-white font-black uppercase tracking-wider text-base h-14 px-8 rounded-full shadow-[0_0_20px_rgba(180,130,30,0.4)] transition-all hover:scale-105"
                 onClick={() => window.open('https://instagram.com/yerdrink', '_blank')}
               >
                 <Instagram className="w-5 h-5 mr-2" />

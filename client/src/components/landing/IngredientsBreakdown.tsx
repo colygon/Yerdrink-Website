@@ -66,7 +66,7 @@ export default function IngredientsBreakdown() {
                   key={i} 
                   className="inline-flex items-center px-3 py-1.5 rounded-full border border-zinc-200 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 text-xs font-bold uppercase tracking-wider text-zinc-600 dark:text-zinc-300"
                 >
-                  <Check className="w-3 h-3 mr-1.5 text-green-500" />
+                  <Check className="w-3 h-3 mr-1.5 text-primary" />
                   {badge}
                 </span>
               ))}

@@ -19,7 +19,7 @@ const benefits = [
     icon: <Leaf className="w-6 h-6" />,
     title: "Organic Ingredients",
     description: "USDA Organic certified ingredients you can actually pronounce.",
-    color: "bg-green-400/10 text-green-400"
+    color: "bg-amber-600/10 text-amber-600"
   },
   {
     icon: <Battery className="w-6 h-6" />,
