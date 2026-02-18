@@ -30,9 +30,9 @@ export default function Hero() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="text-center lg:text-left order-2 lg:order-1 pt-0 lg:pt-32"
           >
-            <h2 className="text-primary text-lg md:text-xl font-bold tracking-[0.2em] uppercase mb-4 w-full mt-4 lg:mt-0">
-              <span className="hidden md:inline">Clean Energy • Electrolytes • Impact</span>
-              <span className="md:hidden flex flex-col items-center gap-1">
+            <h2 className="text-lg md:text-xl font-bold tracking-[0.2em] uppercase mb-4 w-full mt-4 lg:mt-0" style={{ color: '#d4a017', textShadow: '0 0 10px rgba(212, 160, 23, 0.6), 0 0 20px rgba(212, 160, 23, 0.3), 0 0 40px rgba(212, 160, 23, 0.15)' }}>
+              <span className="hidden md:inline bg-gradient-to-r from-yellow-400 via-amber-300 to-yellow-400 bg-clip-text text-transparent drop-shadow-lg" style={{ filter: 'drop-shadow(0 0 8px rgba(255, 200, 50, 0.5))' }}>Clean Energy • Electrolytes • Impact</span>
+              <span className="md:hidden flex flex-col items-center gap-1 bg-gradient-to-r from-yellow-400 via-amber-300 to-yellow-400 bg-clip-text text-transparent" style={{ filter: 'drop-shadow(0 0 8px rgba(255, 200, 50, 0.5))' }}>
                 <span>Clean Energy</span>
                 <span>Electrolytes</span>
                 <span>Impact</span>
