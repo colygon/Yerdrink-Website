@@ -82,7 +82,7 @@ export default function Hero() {
               <img 
                 src={canImage} 
                 alt="Yerdrink Can" 
-                className="relative z-10 w-full h-full object-cover scale-150 drop-shadow-2xl"
+                className="relative z-10 w-full h-full object-cover scale-125 drop-shadow-2xl"
               />
             </div>
           </motion.div>
