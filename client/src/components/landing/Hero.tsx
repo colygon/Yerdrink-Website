@@ -130,10 +130,14 @@ export default function Hero() {
               </a>
             ))}
 
-            <div className="mt-4 flex items-center justify-center gap-2 text-sm text-white/60 hover:text-primary transition-colors cursor-pointer" onClick={() => scrollTo('wholesale')}>
-              <span className="border-b border-white/30 pb-0.5">Retailing or distributing? Click here</span>
-              <ArrowRight className="w-4 h-4" />
-            </div>
+            <button
+              onClick={() => scrollTo('wholesale')}
+              data-testid="link-linktree-wholesale"
+              className="w-full flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-4 text-white font-semibold text-sm hover:bg-primary/20 hover:border-primary/40 hover:scale-[1.02] transition-all active:scale-95"
+            >
+              <span className="text-lg">🏪</span>
+              <span className="flex-1 text-center">Retailing or Distributing?</span>
+            </button>
           </motion.div>
         </div>
       </div>
