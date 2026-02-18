@@ -51,7 +51,7 @@ export default function Navbar() {
             src={logo} 
             alt="Yerdrink Logo" 
             className={`transition-all duration-300 ${
-              scrolled ? "w-24 md:w-32" : "w-32 md:w-40"
+              scrolled ? "w-28 md:w-36 lg:w-32" : "w-36 md:w-44 lg:w-40"
             } drop-shadow-[0_0_10px_rgba(132,204,22,0.3)]`}
           />
         </div>
