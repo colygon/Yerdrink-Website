@@ -1,13 +1,43 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Instagram, ChevronDown } from "lucide-react";
+import { ArrowRight, ChevronDown, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useToast } from "@/hooks/use-toast";
 import heroBg from "@assets/IMG_0598_1771455147389.jpeg";
 import canImage from "@assets/Untitled_design_(2)_1771455156832.png";
 
 
 export default function Hero() {
+  const [email, setEmail] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const { toast } = useToast();
+
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  const handleNewsletterSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!email) return;
+    setSubmitting(true);
+    try {
+      const res = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      if (res.ok) {
+        toast({ title: "You're in!", description: "We'll keep you posted on exclusive launch events." });
+        setEmail("");
+      } else {
+        const data = await res.json();
+        toast({ title: "Oops", description: data.message || "Something went wrong.", variant: "destructive" });
+      }
+    } catch {
+      toast({ title: "Error", description: "Please try again later.", variant: "destructive" });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -46,23 +76,31 @@ export default function Hero() {
               ORGANIC SPARKLING YERBA MATE INFUSED WITH COCONUT WATER AND ELECTROLYTES. THE OFFICIAL DRINK OF EVERYTHING. BUILT FOR WHATEVER'S NEXT.
             </p>
             
-            <div className="hidden lg:flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
-              <Button 
-                size="lg"
-                className="w-full sm:w-auto bg-gradient-to-r from-primary to-amber-500 hover:from-primary/90 hover:to-amber-500/90 text-white font-black uppercase tracking-wider text-base h-14 px-8 rounded-full shadow-[0_0_20px_rgba(180,130,30,0.4)] transition-all hover:scale-105"
-                onClick={() => window.open('https://instagram.com/yerdrink', '_blank')}
-              >
-                <Instagram className="w-5 h-5 mr-2" />
-                Join the Movement
-              </Button>
-              <Button 
-                size="lg"
-                variant="outline"
-                className="w-full sm:w-auto border-2 border-white text-white hover:bg-white/10 hover:text-white font-bold uppercase tracking-wider text-base h-14 px-8 rounded-full"
-                onClick={() => scrollTo('about')}
-              >
-                Learn More
-              </Button>
+            <div className="hidden lg:block">
+              <p className="text-sm text-white/70 uppercase tracking-widest font-bold mb-3">Be First to Know About Exclusive Launch Events</p>
+              <form onSubmit={handleNewsletterSubmit} className="flex items-center gap-3">
+                <div className="relative flex-1 max-w-sm">
+                  <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-white/40" />
+                  <input
+                    type="email"
+                    placeholder="Enter your email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    required
+                    data-testid="input-hero-email"
+                    className="w-full h-14 pl-12 pr-4 rounded-full bg-white/10 border border-white/20 text-white placeholder:text-white/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
+                  />
+                </div>
+                <Button
+                  type="submit"
+                  size="lg"
+                  disabled={submitting}
+                  data-testid="button-hero-signup"
+                  className="bg-gradient-to-r from-primary to-amber-500 hover:from-primary/90 hover:to-amber-500/90 text-white font-black uppercase tracking-wider text-base h-14 px-8 rounded-full shadow-[0_0_20px_rgba(180,130,30,0.4)] transition-all hover:scale-105"
+                >
+                  {submitting ? "Signing Up..." : "Sign Up"}
+                </Button>
+              </form>
             </div>
             
             <div className="hidden lg:flex mt-6 items-center justify-center lg:justify-start gap-2 text-sm text-white/60 hover:text-primary transition-colors cursor-pointer" onClick={() => scrollTo('wholesale')}>
