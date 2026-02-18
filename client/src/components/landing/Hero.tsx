@@ -77,11 +77,11 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.2, type: "spring" }}
             className="relative order-1 lg:order-2 flex justify-center mt-[150px] lg:mt-0"
           >
-            <div className="relative w-full max-w-[250px] md:max-w-[400px] lg:max-w-[500px] aspect-[3/4] overflow-hidden">
+            <div className="relative w-full max-w-[250px] md:max-w-[400px] lg:max-w-[500px]">
               <img 
                 src={canImage} 
                 alt="Yerdrink Can" 
-                className="relative z-10 w-full h-full object-cover scale-110"
+                className="relative z-10 w-full h-auto object-contain"
               />
             </div>
           </motion.div>
