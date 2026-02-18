@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Instagram, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
-import canImage from "@assets/2FC24846-1E6F-421D-A346-AE851A392286_1771454909197.PNG";
+import canImage from "@assets/yerdrink_can_nobg.png";
 
 
 export default function Hero() {
