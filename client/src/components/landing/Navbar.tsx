@@ -92,7 +92,8 @@ export default function Navbar() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: "100%" }}
               transition={{ type: "tween", duration: 0.3 }}
-              className="fixed inset-0 bg-black z-40 flex flex-col items-center justify-center space-y-8"
+              className="fixed top-0 left-0 w-full h-full bg-black z-40 flex flex-col items-center justify-center space-y-8"
+              style={{ minHeight: '100vh', minHeight: '100dvh' }}
             >
               {navLinks.map((link) => (
                 <button
