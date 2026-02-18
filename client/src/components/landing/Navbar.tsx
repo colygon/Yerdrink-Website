@@ -57,21 +57,21 @@ export default function Navbar() {
         </div>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-3 lg:gap-6">
           {navLinks.map((link) => (
             <button
               key={link.name}
               onClick={() => scrollToSection(link.id)}
-              className="text-white hover:text-primary transition-colors font-medium text-sm tracking-wide uppercase"
+              className="text-white hover:text-primary transition-colors font-medium text-xs lg:text-sm tracking-wide uppercase"
             >
               {link.name}
             </button>
           ))}
           <Button 
-            className="bg-primary text-black hover:bg-primary/90 rounded-full font-bold px-6"
+            className="bg-primary text-black hover:bg-primary/90 rounded-full font-bold px-4 lg:px-6 text-xs lg:text-sm"
             onClick={() => window.open('https://instagram.com/yerdrink', '_blank')}
           >
-            <Instagram className="w-4 h-4 mr-2" />
+            <Instagram className="w-4 h-4 mr-1 lg:mr-2" />
             Follow Us
           </Button>
         </div>
