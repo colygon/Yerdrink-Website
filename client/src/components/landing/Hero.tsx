@@ -4,33 +4,6 @@ import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
 import canImage from "@assets/Untitled_design_(4)_copy_5_1765663075368.png";
 
-const linktreeLinks = [
-  {
-    label: "@yerdrink on Instagram",
-    url: "https://www.instagram.com/yerdrink",
-    icon: "📸",
-  },
-  {
-    label: "Yerdrink TikTok",
-    url: "https://www.tiktok.com/@yerdrink",
-    icon: "🎵",
-  },
-  {
-    label: "Add Yerdrink on Snapchat",
-    url: "https://www.snapchat.com/add/yerdrink",
-    icon: "👻",
-  },
-  {
-    label: "Follow on X",
-    url: "https://x.com/yerdrink",
-    icon: "𝕏",
-  },
-  {
-    label: "Invest in Yerdrink",
-    url: "https://bit.ly/yerdeck",
-    icon: "📊",
-  },
-];
 
 export default function Hero() {
   const scrollTo = (id: string) => {
@@ -114,36 +87,6 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          {/* Linktree-style buttons — mobile only */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.5 }}
-            className="order-3 lg:hidden flex flex-col items-center gap-3 w-full max-w-sm mx-auto pb-24 -mt-4"
-          >
-            {linktreeLinks.map((link, i) => (
-              <a
-                key={i}
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid={`link-linktree-${i}`}
-                className="w-full flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-4 text-white font-semibold text-sm hover:bg-primary/20 hover:border-primary/40 hover:scale-[1.02] transition-all active:scale-95"
-              >
-                <span className="text-lg">{link.icon}</span>
-                <span className="flex-1 text-center">{link.label}</span>
-              </a>
-            ))}
-
-            <button
-              onClick={() => scrollTo('wholesale')}
-              data-testid="link-linktree-wholesale"
-              className="w-full flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-4 text-white font-semibold text-sm hover:bg-primary/20 hover:border-primary/40 hover:scale-[1.02] transition-all active:scale-95"
-            >
-              <span className="text-lg">🏪</span>
-              <span className="flex-1 text-center">Retailing or Distributing?</span>
-            </button>
-          </motion.div>
         </div>
       </div>
 

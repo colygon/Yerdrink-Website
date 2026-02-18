@@ -1,5 +1,6 @@
 import Navbar from "@/components/landing/Navbar";
 import Hero from "@/components/landing/Hero";
+import FollowUs from "@/components/landing/FollowUs";
 import WhatIsYerdrink from "@/components/landing/WhatIsYerdrink";
 import IngredientsBreakdown from "@/components/landing/IngredientsBreakdown";
 import WhyItsDifferent from "@/components/landing/WhyItsDifferent";
@@ -16,6 +17,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <FollowUs />
         <WhatIsYerdrink />
         <IngredientsBreakdown />
         <WhyItsDifferent />
