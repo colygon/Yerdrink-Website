@@ -9,6 +9,7 @@ import SocialFeed from "@/components/landing/SocialFeed";
 import Ambassador from "@/components/landing/Ambassador";
 import Wholesale from "@/components/landing/Wholesale";
 import Press from "@/components/landing/Press";
+import DeepSeaElectrolytes from "@/components/landing/DeepSeaElectrolytes";
 import Footer from "@/components/landing/Footer";
 
 export default function Home() {
@@ -20,6 +21,7 @@ export default function Home() {
         <FollowUs />
         <WhatIsYerdrink />
         <IngredientsBreakdown />
+        <DeepSeaElectrolytes />
         <WhyItsDifferent />
         <Mission />
         <SocialFeed />
