@@ -75,7 +75,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 50, rotate: 5 }}
             animate={{ opacity: 1, y: 0, rotate: 0 }}
             transition={{ duration: 0.8, delay: 0.2, type: "spring" }}
-            className="relative order-1 lg:order-2 flex justify-center mt-[150px] lg:mt-0"
+            className="relative order-1 lg:order-2 flex justify-center mt-[100px] lg:mt-0"
           >
             <div className="relative w-full max-w-[250px] md:max-w-[360px] lg:max-w-[450px]">
               <img 
