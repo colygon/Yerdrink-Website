@@ -24,13 +24,6 @@ const linktreeLinks = [
 ];
 
 export default function FollowUs() {
-  const handleClick = (link: typeof linktreeLinks[0], e: React.MouseEvent) => {
-    if (link.isInternal) {
-      e.preventDefault();
-      document.getElementById("wholesale")?.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
     <section className="py-16 bg-black text-white">
       <div className="container px-4 mx-auto">
@@ -53,10 +46,9 @@ export default function FollowUs() {
           {linktreeLinks.map((link, i) => (
             <a
               key={i}
-              href={link.isInternal ? "#wholesale" : link.url}
-              target={link.isInternal ? undefined : "_blank"}
-              rel={link.isInternal ? undefined : "noopener noreferrer"}
-              onClick={(e) => handleClick(link, e)}
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
               data-testid={`link-followus-${i}`}
               className="w-full lg:w-auto flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-4 text-white font-semibold text-sm hover:bg-primary/20 hover:border-primary/40 hover:scale-[1.02] transition-all active:scale-95"
             >

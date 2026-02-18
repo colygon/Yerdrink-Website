@@ -43,7 +43,7 @@ export default function Hero() {
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-amber-400 to-primary">A MATE</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              Organic sparkling yerba mate infused with coconut water and electrolytes. Hydrate yourself while building clean water wells for others.
+              ORGANIC SPARKLING YERBA MATE INFUSED WITH COCONUT WATER AND ELECTROLYTES. THE OFFICIAL DRINK OF EVERYTHING. BUILT FOR WHATEVER'S NEXT.
             </p>
             
             <div className="hidden lg:flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
