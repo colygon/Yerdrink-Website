@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import img1 from "@assets/generated_images/hero_background_with_yerba_mate_splash_and_energy_elements.png";
 import img2 from "@assets/can_yerdrink_1771457926443.png";
 import img3 from "@assets/Untitled+design+(3)_1764826738982.webp";
-import img4 from "@assets/stock_images/professional_beverag_a932cd54.jpg";
+import img4 from "@assets/ali_yerdrink_1771458110682.jpg";
 
 const socialPosts = [
   { img: img1, caption: "Start your morning right. ⚡️" },
