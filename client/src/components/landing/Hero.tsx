@@ -110,7 +110,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.2, type: "spring" }}
             className="relative order-1 lg:order-2 flex justify-center mt-[100px] lg:mt-0"
           >
-            <div className="relative w-full max-w-[220px] md:max-w-[255px] lg:max-w-[315px]">
+            <div className="relative w-full max-w-[220px] md:max-w-[220px] lg:max-w-[315px]">
               <img 
                 src={canImage} 
                 alt="Yerdrink Can" 
