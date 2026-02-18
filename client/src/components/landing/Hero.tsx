@@ -57,8 +57,13 @@ export default function Hero() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="text-center lg:text-left order-2 lg:order-1 pt-0 lg:pt-32"
           >
-            <h2 className="text-primary text-lg md:text-xl font-bold tracking-[0.2em] uppercase mb-4 w-full whitespace-nowrap mt-4 lg:mt-0">
-              Clean Energy • Electrolytes • Impact
+            <h2 className="text-primary text-lg md:text-xl font-bold tracking-[0.2em] uppercase mb-4 w-full mt-4 lg:mt-0">
+              <span className="hidden md:inline">Clean Energy • Electrolytes • Impact</span>
+              <span className="md:hidden flex flex-col items-center gap-1">
+                <span>Clean Energy</span>
+                <span>Electrolytes</span>
+                <span>Impact</span>
+              </span>
             </h2>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-black leading-[0.9] text-white mb-6 drop-shadow-2xl">
               MORE THAN<br />
