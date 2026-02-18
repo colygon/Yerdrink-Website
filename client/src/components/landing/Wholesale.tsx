@@ -8,25 +8,48 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
 import { Loader2, Store } from "lucide-react";
+import { useMutation } from "@tanstack/react-query";
+import { apiRequest } from "@/lib/queryClient";
 
 export default function Wholesale() {
   const [isOpen, setIsOpen] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [businessType, setBusinessType] = useState("");
   const { toast } = useToast();
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    
-    // Simulate API call
-    setTimeout(() => {
-      setIsSubmitting(false);
+  const mutation = useMutation({
+    mutationFn: async (data: Record<string, string>) => {
+      const res = await apiRequest("POST", "/api/wholesale", data);
+      return res.json();
+    },
+    onSuccess: () => {
       setIsOpen(false);
+      setBusinessType("");
       toast({
         title: "Inquiry Sent!",
         description: "Thanks for your interest in stocking Yerdrink. Our sales team will reach out shortly.",
       });
-    }, 1500);
+    },
+    onError: (err: Error) => {
+      toast({
+        title: "Something went wrong",
+        description: err.message,
+        variant: "destructive",
+      });
+    },
+  });
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const formData = new FormData(e.currentTarget);
+    mutation.mutate({
+      businessName: formData.get("business") as string,
+      contactName: formData.get("contact") as string,
+      email: formData.get("email") as string,
+      phone: (formData.get("phone") as string) || "",
+      businessType: businessType || "",
+      location: (formData.get("location") as string) || "",
+      message: (formData.get("message") as string) || "",
+    });
   };
 
   return (
@@ -46,6 +69,7 @@ export default function Wholesale() {
           
           <div className="flex-shrink-0">
             <Button 
+              data-testid="button-wholesale-inquiry"
               size="lg" 
               className="bg-white text-black hover:bg-zinc-200 rounded-full px-8 h-14 text-lg font-bold"
               onClick={() => setIsOpen(true)}
@@ -68,18 +92,18 @@ export default function Wholesale() {
           <form onSubmit={handleSubmit} className="space-y-4 mt-4">
             <div className="space-y-2">
               <Label htmlFor="business">Business Name</Label>
-              <Input id="business" required placeholder="FitLife Gym" />
+              <Input data-testid="input-wholesale-business" id="business" name="business" required placeholder="FitLife Gym" />
             </div>
             
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-2">
                 <Label htmlFor="contact">Contact Name</Label>
-                <Input id="contact" required placeholder="John Smith" />
+                <Input data-testid="input-wholesale-contact" id="contact" name="contact" required placeholder="John Smith" />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="type">Business Type</Label>
-                <Select>
-                  <SelectTrigger>
+                <Select value={businessType} onValueChange={setBusinessType}>
+                  <SelectTrigger data-testid="select-wholesale-type">
                     <SelectValue placeholder="Select type" />
                   </SelectTrigger>
                   <SelectContent>
@@ -96,21 +120,26 @@ export default function Wholesale() {
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-2">
                 <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" required placeholder="john@example.com" />
+                <Input data-testid="input-wholesale-email" id="email" name="email" type="email" required placeholder="john@example.com" />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="phone">Phone</Label>
-                <Input id="phone" type="tel" placeholder="(555) 123-4567" />
+                <Input data-testid="input-wholesale-phone" id="phone" name="phone" type="tel" placeholder="(555) 123-4567" />
               </div>
             </div>
 
             <div className="space-y-2">
+              <Label htmlFor="location">Location / City</Label>
+              <Input data-testid="input-wholesale-location" id="location" name="location" placeholder="Los Angeles, CA" />
+            </div>
+
+            <div className="space-y-2">
               <Label htmlFor="message">Message</Label>
-              <Textarea id="message" placeholder="Tell us about your potential volume..." />
+              <Textarea data-testid="input-wholesale-message" id="message" name="message" placeholder="Tell us about your potential volume..." />
             </div>
             
-            <Button type="submit" className="w-full font-bold" disabled={isSubmitting}>
-              {isSubmitting ? (
+            <Button data-testid="button-wholesale-submit" type="submit" className="w-full font-bold" disabled={mutation.isPending}>
+              {mutation.isPending ? (
                 <>
                   <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                   Sending...
