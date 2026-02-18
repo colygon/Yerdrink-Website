@@ -34,8 +34,8 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
 
-  --font-sans: "Inter", sans-serif;
-  --font-display: "Syne", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-display: "Unbounded", sans-serif;
 
   @keyframes marquee {
     from { transform: translateX(0); }
@@ -48,79 +48,78 @@
   }
 }
 
-/* YERDRINK BRANDING */
+/* LIGHT MODE - YERDRINK BRANDING */
 :root {
   /* Brand Colors */
   /* Lime Green: High Energy */
-  --primary: 84 100% 59%;  /* #CCFF29 - Vibrant Lime */
-  --primary-foreground: 0 0% 0%;
+  --primary: 84 85% 55%; 
+  --primary-foreground: 220 40% 10%;
 
-  /* Electric Blue: Clean Water Impact */
-  --secondary: 195 100% 50%; /* #00BFFF - Deep Sky Blue */
+  /* Electric Blue: Hydration */
+  --secondary: 195 85% 45%;
   --secondary-foreground: 0 0% 100%;
 
-  /* Default to Dark Mode Vibe even in light mode if needed, but let's support both */
-  /* We will force dark mode on the body for this landing page as requested "Dark or rich background" */
-  
-  --background: 240 10% 3.9%;
-  --foreground: 0 0% 98%;
+  /* Clean Backgrounds */
+  --background: 60 20% 98%; /* Slight warm off-white */
+  --foreground: 220 40% 10%; /* Dark Graphite */
 
-  --card: 240 10% 3.9%;
-  --card-foreground: 0 0% 98%;
-
-  --popover: 240 10% 3.9%;
-  --popover-foreground: 0 0% 98%;
+  /* UI Elements */
+  --card: 0 0% 100%;
+  --card-foreground: 220 40% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 40% 10%;
   
-  --muted: 240 3.7% 15.9%;
-  --muted-foreground: 240 5% 64.9%;
+  --muted: 220 10% 94%;
+  --muted-foreground: 220 10% 40%;
   
-  --accent: 84 100% 59%; /* Same as primary for now */
-  --accent-foreground: 0 0% 0%;
+  --accent: 84 85% 90%; /* Light Lime */
+  --accent-foreground: 220 40% 10%;
   
-  --destructive: 0 62.8% 30.6%;
+  --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 240 3.7% 15.9%;
-  --input: 240 3.7% 15.9%;
-  --ring: 84 100% 59%;
+  --border: 220 10% 90%;
+  --input: 220 10% 90%;
+  --ring: 84 85% 55%;
 
-  --radius: 0.5rem;
+  --radius: 1rem;
 
-  --chart-1: 84 100% 59%;
-  --chart-2: 195 100% 50%;
-  --chart-3: 30 100% 50%;
+  --chart-1: 84 85% 55%;
+  --chart-2: 195 85% 45%;
+  --chart-3: 45 90% 55%;
   --chart-4: 280 65% 60%;
   --chart-5: 340 75% 55%;
 }
 
 .dark {
-  --background: 240 10% 3.9%;
-  --foreground: 0 0% 98%;
+  /* Dark Mode - Nightlife Vibe */
+  --background: 220 40% 10%;
+  --foreground: 60 20% 98%;
 
-  --card: 240 10% 3.9%;
-  --card-foreground: 0 0% 98%;
+  --card: 220 35% 13%;
+  --card-foreground: 60 20% 98%;
   
-  --popover: 240 10% 3.9%;
-  --popover-foreground: 0 0% 98%;
+  --popover: 220 35% 13%;
+  --popover-foreground: 60 20% 98%;
 
-  --primary: 84 100% 59%;
-  --primary-foreground: 0 0% 0%;
+  --primary: 84 85% 55%;
+  --primary-foreground: 220 40% 10%;
 
-  --secondary: 195 100% 50%;
+  --secondary: 195 85% 50%;
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 240 3.7% 15.9%;
-  --muted-foreground: 240 5% 64.9%;
+  --muted: 220 30% 20%;
+  --muted-foreground: 220 10% 65%;
 
-  --accent: 84 100% 59%;
-  --accent-foreground: 0 0% 0%;
+  --accent: 84 85% 20%;
+  --accent-foreground: 60 20% 98%;
 
-  --destructive: 0 62.8% 30.6%;
+  --destructive: 0 62% 30%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 240 3.7% 15.9%;
-  --input: 240 3.7% 15.9%;
-  --ring: 84 100% 59%;
+  --border: 220 30% 20%;
+  --input: 220 30% 20%;
+  --ring: 84 85% 55%;
 }
 
 @layer base {
@@ -140,7 +139,7 @@
     text-wrap: balance;
   }
   .glass-panel {
-    @apply bg-black/40 backdrop-blur-md border border-white/10;
+    @apply bg-white/70 dark:bg-black/50 backdrop-blur-md border border-white/20 dark:border-white/10;
   }
   .text-outline {
     -webkit-text-stroke: 1px currentColor;
@@ -155,7 +154,7 @@
     --gap: 2rem;
     display: flex;
     gap: var(--gap);
-    animation: marquee 20s linear infinite;
+    animation: marquee 40s linear infinite;
   }
   
   .animate-float {
