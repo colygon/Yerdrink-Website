@@ -37,8 +37,8 @@ export default function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-black/80 backdrop-blur-md py-3 border-b border-white/10"
-          : "bg-transparent py-4 md:py-6"
+          ? "bg-black/80 backdrop-blur-md py-3 md:py-3 border-b border-white/10"
+          : "bg-transparent py-3 md:py-6"
       }`}
     >
       <div className="container px-4 mx-auto flex justify-between items-center">
@@ -51,7 +51,7 @@ export default function Navbar() {
             src={logo} 
             alt="Yerdrink Logo" 
             className={`transition-all duration-300 ${
-              scrolled ? "w-28 md:w-36 lg:w-32" : "w-36 md:w-44 lg:w-40"
+              scrolled ? "w-32 md:w-36 lg:w-32" : "w-32 md:w-44 lg:w-40"
             } drop-shadow-[0_0_10px_rgba(132,204,22,0.3)]`}
           />
         </div>
