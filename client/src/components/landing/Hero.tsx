@@ -29,7 +29,7 @@ export default function Hero() {
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-center lg:text-left order-2 lg:order-1 pt-48 lg:pt-0"
+            className="text-center lg:text-left order-2 lg:order-1 pt-48 lg:pt-32"
           >
             <h2 className="text-primary text-lg md:text-xl font-bold tracking-[0.2em] uppercase mb-4 w-full whitespace-nowrap mt-4 lg:mt-0">
               Clean Energy • Electrolytes • Impact
