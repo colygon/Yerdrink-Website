@@ -22,11 +22,6 @@ const linktreeLinks = [
     icon: "𝕏",
   },
   {
-    label: "Invest in Yerdrink",
-    url: "https://bit.ly/yerdeck",
-    icon: "📊",
-  },
-  {
     label: "Retailing or Distributing?",
     url: "#wholesale",
     icon: "🏪",
