@@ -43,7 +43,7 @@ export default function FollowUs() {
   };
 
   return (
-    <section className="lg:hidden py-16 bg-black text-white">
+    <section className="py-16 bg-black text-white">
       <div className="container px-4 mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -59,7 +59,7 @@ export default function FollowUs() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="flex flex-col items-center gap-3 w-full max-w-sm mx-auto"
+          className="flex flex-col lg:flex-row lg:flex-wrap items-center justify-center gap-3 w-full max-w-sm lg:max-w-4xl mx-auto"
         >
           {linktreeLinks.map((link, i) => (
             <a
@@ -69,10 +69,10 @@ export default function FollowUs() {
               rel={link.isInternal ? undefined : "noopener noreferrer"}
               onClick={(e) => handleClick(link, e)}
               data-testid={`link-followus-${i}`}
-              className="w-full flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-4 text-white font-semibold text-sm hover:bg-primary/20 hover:border-primary/40 hover:scale-[1.02] transition-all active:scale-95"
+              className="w-full lg:w-auto flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-4 text-white font-semibold text-sm hover:bg-primary/20 hover:border-primary/40 hover:scale-[1.02] transition-all active:scale-95"
             >
               <span className="text-lg">{link.icon}</span>
-              <span className="flex-1 text-center">{link.label}</span>
+              <span className="flex-1 lg:flex-none text-center">{link.label}</span>
             </a>
           ))}
         </motion.div>
