@@ -29,9 +29,9 @@ export default function Hero() {
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-center lg:text-left order-2 lg:order-1 pt-32 lg:pt-0"
+            className="text-center lg:text-left order-2 lg:order-1 pt-48 lg:pt-0"
           >
-            <h2 className="text-primary text-lg md:text-xl font-bold tracking-[0.2em] uppercase mb-4 w-full whitespace-nowrap">
+            <h2 className="text-primary text-lg md:text-xl font-bold tracking-[0.2em] uppercase mb-4 w-full whitespace-nowrap mt-4 lg:mt-0">
               Clean Energy • Electrolytes • Impact
             </h2>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-black leading-[0.9] text-white mb-6 drop-shadow-2xl">
