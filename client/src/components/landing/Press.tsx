@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import canPourImage from "@assets/can_yerdrink_1771458537434.png";
+import canPourImage from "@/assets/images/can-pour-gold.png";
 
 export default function Press() {
   return (
