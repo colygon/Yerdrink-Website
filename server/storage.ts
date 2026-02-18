@@ -1,38 +1,46 @@
-import { type User, type InsertUser } from "@shared/schema";
-import { randomUUID } from "crypto";
-
-// modify the interface with any CRUD methods
-// you might need
+import { db } from "./db";
+import {
+  ambassadorApplications,
+  wholesaleInquiries,
+  newsletterSignups,
+  contactSubmissions,
+  type InsertAmbassador,
+  type AmbassadorApplication,
+  type InsertWholesale,
+  type WholesaleInquiry,
+  type InsertNewsletter,
+  type NewsletterSignup,
+  type InsertContact,
+  type ContactSubmission,
+} from "@shared/schema";
 
 export interface IStorage {
-  getUser(id: string): Promise<User | undefined>;
-  getUserByUsername(username: string): Promise<User | undefined>;
-  createUser(user: InsertUser): Promise<User>;
+  createAmbassadorApplication(data: InsertAmbassador): Promise<AmbassadorApplication>;
+  createWholesaleInquiry(data: InsertWholesale): Promise<WholesaleInquiry>;
+  createNewsletterSignup(data: InsertNewsletter): Promise<NewsletterSignup>;
+  createContactSubmission(data: InsertContact): Promise<ContactSubmission>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<string, User>;
-
-  constructor() {
-    this.users = new Map();
+export class DatabaseStorage implements IStorage {
+  async createAmbassadorApplication(data: InsertAmbassador): Promise<AmbassadorApplication> {
+    const [result] = await db.insert(ambassadorApplications).values(data).returning();
+    return result;
   }
 
-  async getUser(id: string): Promise<User | undefined> {
-    return this.users.get(id);
+  async createWholesaleInquiry(data: InsertWholesale): Promise<WholesaleInquiry> {
+    const [result] = await db.insert(wholesaleInquiries).values(data).returning();
+    return result;
   }
 
-  async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
+  async createNewsletterSignup(data: InsertNewsletter): Promise<NewsletterSignup> {
+    const [result] = await db.insert(newsletterSignups).values(data).returning();
+    return result;
   }
 
-  async createUser(insertUser: InsertUser): Promise<User> {
-    const id = randomUUID();
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
-    return user;
+  async createContactSubmission(data: InsertContact): Promise<ContactSubmission> {
+    const [result] = await db.insert(contactSubmissions).values(data).returning();
+    return result;
   }
 }
 
-export const storage = new MemStorage();
+export const storage = new DatabaseStorage();
