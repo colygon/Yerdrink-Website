@@ -21,12 +21,6 @@ const linktreeLinks = [
     url: "https://x.com/yerdrink",
     icon: "𝕏",
   },
-  {
-    label: "Retailing or Distributing?",
-    url: "#wholesale",
-    icon: "🏪",
-    isInternal: true,
-  },
 ];
 
 export default function FollowUs() {

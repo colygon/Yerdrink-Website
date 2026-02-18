@@ -22,7 +22,7 @@ export default function Mission() {
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20">
               <img src={impactImage} alt="Clean Water Impact" className="w-full h-auto" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
-                <p className="text-white font-bold text-lg">Project Location: Kenya, 2024</p>
+                <p className="text-white font-bold text-lg">Project Location: Niger, 2025</p>
               </div>
             </div>
           </motion.div>
