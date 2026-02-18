@@ -1,0 +1,409 @@
+# YERDRINK — Landing Page Build Prompt
+
+You are building a high-converting, mobile-first landing page website for **YERDRINK**, a next-generation yerba mate energy drink brand. This is a Phase 1 / MVP launch site. The goal is to establish brand legitimacy, tell the story, capture leads, and drive social follows — NOT to sell product online yet.
+
+---
+
+## BRAND CONTEXT
+
+YERDRINK is a clean-energy yerba mate drink positioned at the intersection of modern energy culture and social impact. Every case sold funds clean water wells in Africa and around the world.
+
+**Competitive positioning:**
+- Red Bull = adrenaline / extreme sports
+- Celsius = metabolism / fitness science
+- Guayaki = traditional yerba mate culture
+- **YERDRINK = modern energy + social impact + community movement**
+
+**Brand personality:** Bold, youth-driven, entrepreneurial, mission-focused, social-first. Think the energy of a streetwear drop meets the heart of a nonprofit. Not corporate. Not granola. Clean, modern, and purposeful.
+
+**Core tagline options (use one as primary, others as supporting copy):**
+- "Drink Energy. Build Wells."
+- "Clean Energy With Purpose."
+- "Fuel Yourself. Change the World."
+- "Energy That Gives Back."
+
+---
+
+## TARGET AUDIENCE
+
+**Primary:** 18–35 year olds with active lifestyles — gym culture, productivity/entrepreneur culture, social media native. They currently buy Celsius, Red Bull, or Guayaki. They care about clean ingredients, identity/lifestyle brands, and social belonging.
+
+**Secondary:** Retail/distributor buyers (small grocery, wellness stores, gyms, coffee shops, bars, corner stores, restaurants, offices) looking for high-margin beverages with strong brand stories and social traction.
+
+**Tertiary:** Brand advocates — students, fitness creators, micro-influencers, community leaders who want to be part of a movement, earn affiliate revenue, and create social impact.
+
+---
+
+## WHAT TO BUILD
+
+A single-page (or minimal multi-section) responsive landing page website with the following sections, in this order. The site should feel premium, high-energy, and lifestyle-forward — similar in polish and modularity to celsius.com but with its own distinct identity.
+
+---
+
+### SECTION 1: HERO
+
+This is the first thing anyone sees. It must immediately communicate energy, identity, and purpose.
+
+**Headline:** "Clean Energy. Real Impact."
+
+**Subheadline:** "YERDRINK is the next-generation yerba mate energy drink powering performance while funding clean water projects worldwide."
+
+**CTA buttons (in priority order):**
+1. "Follow the Movement" — links to Instagram (primary CTA, make this the most visually prominent)
+2. "Learn More" — smooth scrolls to the product section
+3. "Stock YERDRINK" — scrolls to wholesale section
+
+**Design direction:**
+- Full-viewport hero with bold, high-contrast visuals
+- Dark or rich background with vibrant accent colors matching brand palette
+- Product can imagery should be featured prominently — ideally with a subtle animation or rotation effect
+- High-energy lifestyle feel — not stock photo corporate, more authentic/street/active
+- The hero should feel like you landed on the next big thing
+
+**Reference pattern:** Celsius uses a lifestyle-forward hero with product imagery and clear value prop. Do the same but with more edge and movement energy. Less corporate fitness, more cultural movement.
+
+---
+
+### SECTION 2: WHAT IS YERDRINK?
+
+A short, punchy explainer section. This is NOT a wall of text — it's a quick-scan section that answers "what is this and why should I care?"
+
+**Content to convey:**
+- YERDRINK is a clean-energy drink made with yerba mate
+- It delivers smooth, sustained energy without the crash
+- No synthetic junk — clean ingredients you can trust
+- Every purchase funds clean water projects globally
+
+**Design direction:**
+- 3-4 short benefit blocks or cards with icons/illustrations
+- Benefit-led language (what it does for YOU), not feature-led
+- Keep it scannable — short headlines, 1-2 sentence descriptions max
+- Consider a split layout: lifestyle image on one side, benefit points on the other
+
+**Reference pattern:** Celsius uses benefit-led product descriptions tied to use cases ("fueling active lifestyles," "performance energy"). Mirror this approach but swap in YERDRINK's unique value props (clean energy, impact, community).
+
+---
+
+### SECTION 3: INGREDIENTS BREAKDOWN
+
+Build trust through transparency. This section shows what's in the drink and why each ingredient matters.
+
+**Key ingredients to highlight:**
+- Yerba Mate — natural, sustained energy from South America
+- Natural Caffeine — no synthetic caffeine
+- No Crash Formula — smooth energy curve
+- No Artificial Flavors, Colors, or Sweeteners
+- Functional benefits (antioxidants, mental clarity, metabolism support)
+
+**Design direction:**
+- Clean visual icons or illustrations for each ingredient
+- Consider a horizontal scrollable card layout on mobile
+- Highlight key "free from" badges: No Sugar, No Artificial Colors, No Synthetic Caffeine, Vegan, Gluten-Free (include whichever are accurate — use placeholders if needed)
+- This section should feel scientific but accessible — NOT like a nutrition label, more like a premium ingredient story
+
+**Reference pattern:** Celsius prominently features "no sugar, no high fructose corn syrup, no artificial colors or flavors, very low sodium" with vegan/gluten-free/soy-free badges. Replicate this trust-building badge pattern. Their "The Science" page explains mechanisms in plain language — use that approachable-but-credible tone.
+
+---
+
+### SECTION 4: WHY IT'S DIFFERENT
+
+A competitive comparison section that positions YERDRINK against the category. This is a key persuasion moment.
+
+**Comparison framework:**
+| Brand | Positioning |
+|-------|------------|
+| Red Bull | Synthetic caffeine, sugar-loaded, adrenaline marketing |
+| Celsius | Formula-driven, fitness-focused, science-heavy |
+| Guayaki | Traditional yerba mate, earthy/cultural, limited energy positioning |
+| **YERDRINK** | **Modern, clean, mission-driven, community-first, real impact** |
+
+**Design direction:**
+- Do NOT make this a literal side-by-side table bashing competitors — keep it classy
+- Instead, use a "what makes us different" framing with 3-4 differentiator cards or a visual comparison strip
+- Emphasize: clean ingredients + real energy + social mission + community movement
+- This section should make the visitor feel like YERDRINK is the obvious modern choice
+
+---
+
+### SECTION 5: OUR MISSION — CLEAN WATER
+
+This is the emotional heart of the site. This section needs to HIT.
+
+**Headline:** "Drink Energy. Build Wells."
+
+**Content:**
+- Every case of YERDRINK sold helps fund clean water wells in communities that need it most
+- This isn't charity marketing — it's built into the business model
+- Include placeholder for impact metrics (e.g., "X wells funded", "X lives impacted" — use placeholder numbers or a "coming soon" treatment)
+- Space for partner logos (water.org, charity:water, or custom — use placeholders)
+- Photo/visual treatment showing the mission in action (use placeholder image areas)
+
+**Design direction:**
+- Full-width section with emotional visual treatment
+- Consider a darker or contrasting background to make this section feel distinct and important
+- Large, impactful typography
+- This should feel like a movement, not a corporate CSR footnote
+- Optional: a subtle counter or metric visualization (even if placeholder)
+
+**Reference pattern:** This is YERDRINK's biggest differentiator from Celsius and every other energy drink. Celsius has no equivalent emotional hook. Lean into this HARD. This is the "emotional moat."
+
+---
+
+### SECTION 6: SOCIAL / FOLLOW THE MOVEMENT
+
+Drive Instagram and TikTok follows. Social proof and community are critical for this brand.
+
+**Headline:** "Follow the Movement"
+
+**Content:**
+- Embedded Instagram feed or grid (use a feed embed widget or styled placeholder grid showing lifestyle content)
+- TikTok link/integration
+- Large, clear social follow CTAs for Instagram and TikTok
+- Consider showing follower counts if/when they're impressive enough
+
+**Design direction:**
+- Visual, image-heavy section
+- Grid or carousel of social content
+- Make the follow buttons unmissable
+- This should feel like joining something, not just clicking a social icon in a footer
+
+---
+
+### SECTION 7: AMBASSADOR PROGRAM
+
+Recruit brand advocates. This is a lead generation section.
+
+**Headline:** "Join the YERDRINK Movement"
+
+**Subheadline:** "Become an ambassador. Get product. Earn commissions. Spread impact."
+
+**What to communicate:**
+- Get free or discounted product
+- Earn commissions on referrals
+- Be part of the founding community
+- Help fund clean water while building your brand
+
+**CTA:** "Apply Now" — opens a form (see Forms section below)
+
+**Design direction:**
+- Aspirational but accessible — "this could be you"
+- Consider lifestyle imagery of young people/creators repping the brand
+- Keep the form simple for Phase 1 (name, email, Instagram handle, why you want to join)
+
+**Reference pattern:** Celsius has "Celsius On Campus" targeting college ambassadors with community, events, and engagement. YERDRINK's version should feel broader and more entrepreneurial — not just campus, but creators, gym-goers, community leaders everywhere.
+
+---
+
+### SECTION 8: STOCK YERDRINK (WHOLESALE / DISTRIBUTOR)
+
+B2B lead capture for retailers and distributors.
+
+**Headline:** "Stock YERDRINK"
+
+**Subheadline:** "Bring clean energy to your customers. High margins, strong brand, real impact."
+
+**What to communicate:**
+- High-margin, fast-moving beverage
+- Strong brand story that sells itself
+- Growing social presence driving demand
+- Easy to get started
+
+**CTA:** "Wholesale Inquiry" — opens a form (see Forms section below)
+
+**Design direction:**
+- Professional but still on-brand — not a separate B2B feel
+- Keep it brief — this is a lead capture, not a sales deck
+- Form fields: Business name, contact name, email, phone, business type (dropdown: gym, grocery, cafe, wellness store, other), location/city, brief message
+
+---
+
+### SECTION 9: PRESS / MEDIA
+
+Future-proofed section for media coverage.
+
+**Headline:** "YERDRINK in the News"
+
+**Design direction:**
+- For now, this can be a minimal section with placeholder logo slots for future press mentions
+- Include a "Press inquiries: press@YERDRINK.com" contact line (use placeholder email)
+- Design it so it's easy to add press logos and article links later
+- If there's no press yet, this section can be hidden or show a "Coming Soon" treatment — but have the component built and ready
+
+---
+
+### SECTION 10: FOOTER
+
+**Include:**
+- YERDRINK logo
+- Navigation links: About, Products, Mission, Ambassador, Wholesale, Contact, Press
+- Social media icons: Instagram, TikTok, Twitter/X (linked)
+- Email signup — simple inline email capture with CTA like "Stay in the Loop" or "Join the Movement"
+- Legal links: Privacy Policy, Terms of Service
+- Copyright line
+- Optional: "Jobs" link (can be placeholder)
+
+**Design direction:**
+- Clean, organized, on-brand
+- Email capture in the footer is important — this is a secondary conversion point
+- Social icons should be prominent, not tiny afterthoughts
+
+---
+
+## FORMS & LEAD CAPTURE
+
+The site needs these functional forms for Phase 1:
+
+1. **Email signup** (footer + optionally a popup or inline CTA)
+   - Fields: Email address only
+   - Should integrate with an email marketing service (Mailchimp, ConvertKit, or similar)
+   - Success state: confirmation message
+
+2. **Ambassador application**
+   - Fields: Full name, email, Instagram handle, TikTok handle (optional), city/state, short answer "Why do you want to be a YERDRINK ambassador?"
+   - Submit to email notification and/or stored in a simple backend
+   - Success state: "Thanks for applying! We'll be in touch."
+
+3. **Wholesale inquiry**
+   - Fields: Business name, contact name, email, phone, business type (dropdown), location, message
+   - Submit to email notification and/or stored in a simple backend
+   - Success state: confirmation message
+
+4. **General contact**
+   - Fields: Name, email, subject (dropdown: General, Press, Partnership, Other), message
+   - Submit to email notification
+   - Can be a section or a simple modal/page
+
+All forms should have basic client-side validation, clean error states, and mobile-friendly input handling.
+
+---
+
+## DESIGN & UX REQUIREMENTS
+
+### Visual Direction
+- **Premium, bold, high-energy** — not generic startup template vibes
+- Dark mode or dark-background-dominant with vibrant accent colors
+- Strong typography hierarchy — large impactful headlines, clean body text
+- Product photography should be central (use placeholder product images — cans, lifestyle shots)
+- Motion and micro-interactions where appropriate (scroll animations, hover effects, subtle parallax) but don't overdo it — performance matters
+
+### Layout Patterns
+- **Modular stacked sections** — each section is its own full-width block with distinct visual treatment
+- Alternating visual rhythms (image-left/text-right, then text-left/image-right, then full-width, etc.)
+- Generous whitespace between sections
+- Sticky or fixed navigation header with smooth scroll to sections
+- Mobile hamburger menu
+
+### Responsive Design
+- **Mobile-first** — the majority of traffic will come from Instagram/TikTok and will be on phones
+- Every section must look great on mobile, tablet, and desktop
+- Touch-friendly tap targets, properly sized form inputs on mobile
+- Images should be optimized and lazy-loaded
+- Test at 375px (iPhone SE), 390px (iPhone 14), 768px (iPad), and 1440px (desktop)
+
+### Navigation
+- Fixed/sticky top navigation bar
+- Logo on left, nav links on right (desktop), hamburger menu (mobile)
+- Nav items: About, Ingredients, Mission, Ambassador, Wholesale, Contact
+- All nav items smooth-scroll to the corresponding section
+- CTA button in the nav: "Follow Us" or primary social link
+
+### Performance
+- Fast load times — optimize images, minimize JavaScript bundle
+- Smooth scroll animations that don't jank
+- Lazy load images below the fold
+- Target Lighthouse score of 90+ on mobile
+
+### SEO
+- Proper semantic HTML structure (h1, h2, h3 hierarchy)
+- Meta title: "YERDRINK — Clean Energy With Purpose | Yerba Mate Energy Drink"
+- Meta description: "YERDRINK is a next-generation yerba mate energy drink delivering clean energy while funding clean water projects worldwide. Join the movement."
+- Open Graph and Twitter Card meta tags with brand imagery
+- Schema markup for the organization
+- Alt text on all images
+- Clean URL structure
+
+### Accessibility
+- Semantic HTML throughout
+- Sufficient color contrast ratios (WCAG AA minimum)
+- Keyboard navigable
+- Alt text on images
+- Proper form labels and ARIA attributes
+- Focus states on interactive elements
+
+---
+
+## CONTENT & COPY TONE
+
+**Voice:** Confident, direct, energetic, purposeful. Not salesy or try-hard. Speak like a brand that knows it's building something real.
+
+**Tone references:**
+- Celsius's benefit-led, lifestyle-forward copy — but with more soul and edge
+- The confidence of a Nike "Just Do It" campaign
+- The community feel of a brand like Gymshark or Liquid Death
+
+**Copy rules:**
+- Short sentences. Punchy paragraphs.
+- Lead with benefits, not features
+- Use "you" language — speak directly to the visitor
+- Avoid corporate jargon, health disclaimers overload, or anything that feels like a press release
+- The mission copy (clean water) should be genuine and impactful, not performative
+
+---
+
+## ANALYTICS & TRACKING
+
+Install on the site:
+- Google Analytics 4 (or a modern analytics solution)
+- Meta Pixel (Facebook/Instagram) for future retargeting
+- TikTok Pixel for future retargeting
+- Event tracking on: all CTA button clicks, form submissions, social link clicks, scroll depth
+
+---
+
+## PLACEHOLDER CONTENT NOTES
+
+Since this is a startup, some content will need placeholders. Build the site so these are easy to swap:
+
+- **Product images:** Use placeholder can mockups or solid color blocks sized for product photography. Design the layout so dropping in real product shots later is seamless.
+- **Lifestyle photography:** Use high-quality placeholder images (unsplash-style) of active, diverse young people in gym/outdoor/urban settings. Make it easy to swap with branded photography later.
+- **Impact metrics:** Use placeholder numbers like "10+ wells funded" or "1,000+ lives impacted" or style them as "Coming Soon" — just make sure the component is built.
+- **Press logos:** Empty logo slots or generic placeholder badges.
+- **Social feed:** If a live Instagram embed isn't feasible yet, create a styled grid with placeholder images that links to the Instagram profile.
+
+---
+
+## WHAT NOT TO BUILD (OUT OF SCOPE FOR PHASE 1)
+
+- No ecommerce / shopping cart / checkout (Shopify integration is Phase 2)
+- No store locator map (Phase 2)
+- No user accounts or login system
+- No blog or news section (Phase 2)
+- No affiliate dashboard or tracking system
+- No inventory management
+- No event pages
+- "Buy Now" buttons should either be hidden, link to a "Coming Soon" page, or link to an external retailer if available
+
+---
+
+## DEPLOYMENT
+
+The site should be production-ready and deployable. Ensure:
+- The build is optimized for production
+- Environment variables are used for any API keys or service integrations
+- The site works with a custom domain
+- SSL/HTTPS ready
+
+---
+
+## SUMMARY OF PRIORITIES
+
+In order of importance, the site must:
+
+1. **Look incredible** — first impressions are everything for a CPG brand targeting 18-35 year olds
+2. **Tell the story** — who we are, what we make, why it matters (clean water mission)
+3. **Drive social follows** — Instagram and TikTok are the primary growth channels right now
+4. **Capture leads** — email signups, ambassador applications, wholesale inquiries
+5. **Build trust** — clean ingredients, transparent mission, professional presentation
+6. **Be fast and mobile-first** — most traffic comes from social media on phones
+
+Build this like you're launching a brand that's going to be on every shelf in America. Because that's the plan.
