@@ -1,8 +1,8 @@
 export default function FontCompare() {
   const fonts = [
-    { name: "Bebas Neue", family: "'Bebas Neue', sans-serif", weight: 400 },
-    { name: "Montserrat Black", family: "'Montserrat', sans-serif", weight: 900 },
-    { name: "Oswald Bold", family: "'Oswald', sans-serif", weight: 700 },
+    { name: "Rubik Bubbles", family: "'Rubik Bubbles', cursive", weight: 400 },
+    { name: "Modak", family: "'Modak', cursive", weight: 400 },
+    { name: "Titan One", family: "'Titan One', cursive", weight: 400 },
   ];
 
   return (
