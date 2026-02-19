@@ -39,8 +39,8 @@ export default function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-black/80 backdrop-blur-md py-1 md:py-1 border-b border-white/10"
-          : "bg-transparent py-1 md:py-3"
+          ? "bg-black/80 backdrop-blur-md py-0 md:py-0 border-b border-white/10"
+          : "bg-transparent py-0 md:py-1"
       }`}
     >
       <div className="container px-4 mx-auto flex justify-between items-center">
