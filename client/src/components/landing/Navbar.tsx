@@ -64,7 +64,7 @@ export default function Navbar() {
             <button
               key={link.name}
               onClick={() => scrollToSection(link.id)}
-              className="text-white hover:text-primary transition-colors font-medium text-xs lg:text-sm tracking-wide capitalize"
+              className="text-white hover:text-primary transition-colors font-semibold text-xs lg:text-sm tracking-wide capitalize"
             >
               {link.name}
             </button>
