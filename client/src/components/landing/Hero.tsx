@@ -74,7 +74,7 @@ export default function Hero() {
             </p>
             
             <div className="hidden lg:block">
-              <p className="text-sm text-white/70 tracking-wide font-bold mb-3">Be First to Know About Exclusive Launch Events</p>
+              <p className="text-sm text-white/70 tracking-wide font-bold mb-3">Be first to know about exclusive launch events.</p>
               <form onSubmit={handleNewsletterSubmit} className="flex items-center gap-3">
                 <div className="relative flex-1 max-w-sm">
                   <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-white/40" />
