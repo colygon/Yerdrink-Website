@@ -11,6 +11,7 @@ import Wholesale from "@/components/landing/Wholesale";
 import Press from "@/components/landing/Press";
 import DeepSeaElectrolytes from "@/components/landing/DeepSeaElectrolytes";
 import Footer from "@/components/landing/Footer";
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground font-sans selection:bg-primary selection:text-black overflow-x-hidden">

@@ -63,11 +63,11 @@ export default function Hero() {
             <h2 className="text-xs md:text-base font-bold tracking-[0.1em] md:tracking-[0.15em] uppercase mb-4 w-full mt-4 lg:mt-0 whitespace-nowrap" style={{ color: '#d4a017', textShadow: '0 0 10px rgba(212, 160, 23, 0.6), 0 0 20px rgba(212, 160, 23, 0.3), 0 0 40px rgba(212, 160, 23, 0.15)' }}>
               <span className="bg-gradient-to-r from-yellow-400 via-amber-300 to-yellow-400 bg-clip-text text-transparent drop-shadow-lg" style={{ filter: 'drop-shadow(0 0 8px rgba(255, 200, 50, 0.5))' }}>Clean Energy • Electrolytes • Impact</span>
             </h2>
-            <h1 className="text-6xl md:text-8xl lg:text-9xl font-normal leading-[0.9] text-white mb-6 drop-shadow-2xl" style={{ fontFamily: "'Modak', cursive" }}>
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-black leading-[0.9] text-white mb-6 drop-shadow-2xl">
               MORE THAN<br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-amber-400 to-primary">A MATE</span>
             </h1>
-            <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-2xl lg:max-w-3xl mx-auto leading-relaxed text-center lg:text-left">
+            <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-2xl mx-auto leading-relaxed text-center">
               Organic sparkling yerba mate<br /> infused with coconut water and electrolytes.<br />
               The official drink of everything.<br />
               <span className="font-bold">Built for whatever's next.</span>
