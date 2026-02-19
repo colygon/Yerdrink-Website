@@ -11,6 +11,7 @@ import Wholesale from "@/components/landing/Wholesale";
 import Press from "@/components/landing/Press";
 import DeepSeaElectrolytes from "@/components/landing/DeepSeaElectrolytes";
 import Footer from "@/components/landing/Footer";
+import FontCompare from "@/components/landing/FontCompare";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <FontCompare />
         <FollowUs />
         <WhatIsYerdrink />
         <IngredientsBreakdown />
