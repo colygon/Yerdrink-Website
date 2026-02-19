@@ -9,7 +9,7 @@ import {
 
 const ingredients = [
   {
-    name: "Organic Yerba Maté",
+    name: "Organic Yerba Mate",
     description: "South American super-leaf providing balanced energy and antioxidants.",
     icon: "🍃"
   },
