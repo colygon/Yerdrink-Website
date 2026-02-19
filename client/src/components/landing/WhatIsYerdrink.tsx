@@ -6,7 +6,7 @@ const benefits = [
   {
     icon: <Zap className="w-6 h-6" />,
     title: "Clean Energy",
-    description: "90mg of natural caffeine from organic yerba mate. No jitters, no crash.",
+    description: "90mg of natural caffeine from organic yerba maté. No jitters, no crash.",
     color: "bg-yellow-400/10 text-yellow-400"
   },
   {

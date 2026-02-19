@@ -45,7 +45,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img 
           src={heroBg} 
-          alt="Yerba Mate Splash" 
+          alt="Yerba Maté Splash" 
           className="w-full h-full object-cover opacity-60"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/80" />
@@ -65,10 +65,10 @@ export default function Hero() {
             </h2>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-black leading-[0.9] text-white mb-6 drop-shadow-2xl">
               MORE THAN<br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-amber-400 to-primary">A MATE</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-amber-400 to-primary">A MATÉ</span>
             </h1>
             <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-4xl mx-auto lg:mx-0 leading-relaxed text-center lg:text-left">
-              Organic sparkling yerba mate<br /><span className="whitespace-nowrap"> infused with coconut water and electrolytes.</span><br />
+              Organic sparkling yerba maté<br /><span className="whitespace-nowrap"> infused with coconut water and electrolytes.</span><br />
               The official drink of everything.<br />
               <span className="font-bold">For Whatevers Next</span>
             </p>

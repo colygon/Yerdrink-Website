@@ -5,7 +5,7 @@ export default function WhyItsDifferent() {
   const differentiators = [
     {
       title: "Caffeine",
-      yerdrink: "90mg Natural (Mate)",
+      yerdrink: "90mg Natural (Maté)",
       others: "200mg+ Synthetic",
       description: "Balanced energy without the jitters or crash."
     },

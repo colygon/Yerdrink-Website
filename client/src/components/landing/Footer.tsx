@@ -49,7 +49,7 @@ export default function Footer() {
               className="w-32 mb-6 grayscale hover:grayscale-0 transition-all opacity-80 hover:opacity-100"
             />
             <p className="text-zinc-500 text-sm mb-6">
-              Organic sparkling yerba mate with electrolytes and purpose.
+              Organic sparkling yerba maté with electrolytes and purpose.
             </p>
             <div className="flex gap-4">
               <a href="https://instagram.com/yerdrink" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center hover:bg-primary hover:text-black transition-colors">
