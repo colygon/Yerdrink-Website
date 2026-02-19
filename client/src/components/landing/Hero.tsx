@@ -67,7 +67,7 @@ export default function Hero() {
               MORE THAN<br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-amber-400 to-primary">A MATE</span>
             </h1>
-            <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto lg:mx-0 leading-relaxed text-center lg:text-left">
+            <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-4xl mx-auto lg:mx-0 leading-relaxed text-center lg:text-left">
               Organic sparkling yerba mate<br /> infused with coconut water and electrolytes.<br />
               The official drink of everything.<br />
               <span className="font-bold">Built for whatever's next.</span>
