@@ -9,6 +9,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Loader2 } from "lucide-react";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
+import ambassadorImg from "@assets/B560D45E-2CEC-4E10-8B0A-0CE2D95CEA43_2_1771581595618.PNG";
 
 export default function Ambassador() {
   const [isOpen, setIsOpen] = useState(false);
@@ -49,29 +50,28 @@ export default function Ambassador() {
   };
 
   return (
-    <section id="ambassador" className="py-24 bg-primary text-black relative overflow-hidden">
-      <div className="container px-4 mx-auto relative z-10 text-center">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          className="max-w-3xl mx-auto"
+    <section id="ambassador" className="relative overflow-hidden">
+      <motion.div
+        initial={{ opacity: 0, scale: 0.95 }}
+        whileInView={{ opacity: 1, scale: 1 }}
+        viewport={{ once: true }}
+        className="relative w-full"
+      >
+        <img
+          src={ambassadorImg}
+          alt="I Love Yerba Mate and Coconut Water - Become an Ambassador"
+          className="w-full h-auto block"
+        />
+        <Button
+          data-testid="button-ambassador-apply"
+          size="lg"
+          className="absolute bg-black/80 text-white hover:bg-black rounded-md px-6 py-3 text-sm md:text-lg font-bold shadow-xl hover:scale-105 transition-all border border-white/30"
+          style={{ left: '13%', bottom: '18%', transform: 'translate(-50%, 0)' }}
+          onClick={() => setIsOpen(true)}
         >
-          <h2 className="text-4xl md:text-6xl font-display font-black mb-6">BECOME AN AMBASSADOR</h2>
-          <p className="text-xl md:text-2xl font-medium mb-10 text-primary-foreground/80">
-            Join the team. Spread the energy. Earn rewards and make an impact.
-          </p>
-          
-          <Button 
-            data-testid="button-ambassador-apply"
-            size="lg" 
-            className="bg-black text-white hover:bg-zinc-800 rounded-full px-10 h-16 text-xl font-bold shadow-xl hover:scale-105 transition-all"
-            onClick={() => setIsOpen(true)}
-          >
-            Apply Now
-          </Button>
-        </motion.div>
-      </div>
+          Apply Now
+        </Button>
+      </motion.div>
 
       <Dialog open={isOpen} onOpenChange={setIsOpen}>
         <DialogContent className="sm:max-w-[500px]">
