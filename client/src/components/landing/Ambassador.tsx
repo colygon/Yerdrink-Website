@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Loader2 } from "lucide-react";
+import ambassadorImg from "@assets/B560D45E-2CEC-4E10-8B0A-0CE2D95CEA43_2_1771581943287.PNG";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 
@@ -58,9 +59,15 @@ export default function Ambassador() {
           className="max-w-3xl mx-auto"
         >
           <h2 className="text-4xl md:text-6xl font-display font-black mb-6">BECOME AN AMBASSADOR</h2>
-          <p className="text-xl md:text-2xl font-medium mb-10 text-primary-foreground/80">
+          <p className="text-xl md:text-2xl font-medium mb-8 text-primary-foreground/80">
             Join the team. Spread the energy. Earn rewards and make an impact.
           </p>
+
+          <img 
+            src={ambassadorImg} 
+            alt="I Love Yerba Mate and Coconut Water - Yerdrink" 
+            className="mx-auto rounded-2xl shadow-2xl mb-10 max-w-full md:max-w-2xl"
+          />
           
           <Button 
             data-testid="button-ambassador-apply"
