@@ -107,7 +107,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-zinc-900 pt-8 flex flex-col md:flex-row justify-between items-center text-zinc-600 text-sm">
-          <p>© 2026 Yerdrink Inc. All rights reserved.</p>
+          <p>© 2026 Yerdrink Inc. All rights reserved. Born in San Francisco, California, USA.</p>
           <div className="flex gap-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
