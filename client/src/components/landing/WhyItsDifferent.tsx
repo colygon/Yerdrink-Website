@@ -11,7 +11,7 @@ export default function WhyItsDifferent() {
     },
     {
       title: "Sugar",
-      yerdrink: "5g Organic Cane",
+      yerdrink: "5g Real Organic Cane",
       others: "20g+ or Artificial",
       description: "Just enough sweetness, no chemical aftertaste."
     },
