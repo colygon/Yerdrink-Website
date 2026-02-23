@@ -26,8 +26,8 @@ export default function DeepSeaElectrolytes() {
           <p className="text-sm font-bold tracking-widest uppercase mb-4" style={{ color: '#d4a017' }}>
             Sourced from the Deep
           </p>
-          <h2 className="text-4xl md:text-6xl font-display font-black mb-6">
-            DEEP SEA ELECTROLYTES
+          <h2 className="text-3xl sm:text-4xl md:text-6xl font-display font-black mb-6">
+            DEEP SEA<br className="sm:hidden" /> ELECTROLYTES
           </h2>
           <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
             Naturally occurring minerals drawn from deep ocean water — rich in magnesium, potassium, and trace elements your body craves. No synthetic additives. Just what the sea provides.
