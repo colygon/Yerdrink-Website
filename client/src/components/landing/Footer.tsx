@@ -79,7 +79,7 @@ export default function Footer() {
             <ul className="space-y-4 text-zinc-400">
               <li><a href="#wholesale" className="hover:text-primary transition-colors">Wholesale</a></li>
               <li><a href="#wholesale" className="hover:text-primary transition-colors">Distribution</a></li>
-              <li><a href="mailto:press@yerdrink.com" className="hover:text-primary transition-colors">Press Inquiries</a></li>
+              <li><a href="mailto:Tom@yerdrink.com" className="hover:text-primary transition-colors">Press Inquiries</a></li>
               <li><a href="mailto:adam@yerdrink.com" className="hover:text-primary transition-colors">Contact</a></li>
             </ul>
           </div>
