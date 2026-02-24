@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import impactImage from "@assets/Untitled+design+(3)_1764826738982.webp";
 import { Droplet, Globe, Heart } from "lucide-react";
 
 export default function Mission() {
@@ -11,27 +10,12 @@ export default function Mission() {
       </div>
 
       <div className="container px-4 mx-auto relative z-10">
-        <div className="flex flex-col lg:flex-row items-center gap-16">
-          
+        <div className="max-w-3xl mx-auto text-center">
           <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="flex-1 w-full order-2 lg:order-1"
-          >
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20">
-              <img src={impactImage} alt="Clean Water Impact" className="w-full h-auto" />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
-                <p className="text-white font-bold text-lg">Project Location: Niger, 2025</p>
-              </div>
-            </div>
-          </motion.div>
-
-          <motion.div 
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="flex-1 space-y-8 order-1 lg:order-2"
+            className="space-y-8"
           >
             <div className="inline-flex items-center gap-2 px-4 py-1 bg-white/20 rounded-full backdrop-blur-sm text-sm font-bold tracking-wider mb-2">
               <Globe className="w-4 h-4" />
@@ -47,7 +31,7 @@ export default function Mission() {
               Every can of Yerdrink helps bring clean water to communities in need. We believe beverage can be a force multiplier for community and global good.
             </p>
             
-            <div className="grid grid-cols-2 gap-8 pt-8 border-t border-white/20">
+            <div className="grid grid-cols-2 gap-8 pt-8 border-t border-white/20 text-left">
               <div>
                 <div className="flex items-center gap-2 mb-2">
                   <Droplet className="w-6 h-6 text-blue-300" />
@@ -64,7 +48,6 @@ export default function Mission() {
               </div>
             </div>
           </motion.div>
-
         </div>
       </div>
     </section>
