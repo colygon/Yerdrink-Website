@@ -41,7 +41,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-[100dvh] lg:h-[100dvh] lg:min-h-[800px] flex items-center justify-center overflow-hidden bg-black text-white">
+    <section id="hero" className="relative min-h-[100dvh] lg:h-[100dvh] lg:min-h-[800px] flex items-center justify-center overflow-hidden bg-black text-white">
       <div className="absolute inset-0 z-0">
         <img 
           src={heroBg} 

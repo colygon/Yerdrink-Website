@@ -28,7 +28,7 @@ export default function Navbar() {
   };
 
   const navLinks = [
-    { name: "About", id: "top" },
+    { name: "About", id: "hero" },
     { name: "Ingredients", id: "ingredients" },
     { name: "Giving Back", id: "mission" },
     { name: "Ambassador", id: "ambassador" },
