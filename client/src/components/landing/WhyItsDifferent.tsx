@@ -7,7 +7,7 @@ export default function WhyItsDifferent() {
       title: "Caffeine",
       yerdrink: "90mg Organic (Mate)",
       others: "200mg+ Synthetic",
-      description: "Balanced energy without the jitters or crash."
+      description: "Naturally balanced energy without the jitters or crash."
     },
     {
       title: "Sugar",
