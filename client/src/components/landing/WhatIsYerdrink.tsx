@@ -31,17 +31,6 @@ export default function WhatIsYerdrink() {
     <section id="about" className="py-20 md:py-32 bg-zinc-50 dark:bg-zinc-950">
       <div className="container px-4 mx-auto">
 
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <motion.span 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="inline-block px-4 py-1 bg-primary/10 text-primary-dark font-bold rounded-full text-sm mb-4 tracking-wider border border-primary/20"
-          >
-            WHAT IS YERDRINK?
-          </motion.span>
-        </div>
-
         <div id="ingredients">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
