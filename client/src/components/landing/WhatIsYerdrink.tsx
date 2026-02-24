@@ -49,7 +49,7 @@ export default function WhatIsYerdrink() {
             transition={{ delay: 0.1 }}
             className="text-4xl md:text-5xl font-display font-bold mb-6"
           >
-            The Modern Energy Standard
+            Energy Drinks are dead.
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
