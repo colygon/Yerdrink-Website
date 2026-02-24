@@ -97,25 +97,6 @@ export default function WhatIsYerdrink() {
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
-          {benefits.map((benefit, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              className="bg-white dark:bg-zinc-900 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow border border-zinc-100 dark:border-zinc-800"
-            >
-              <div className={`w-14 h-14 rounded-2xl ${benefit.color} flex items-center justify-center mb-6`}>
-                {benefit.icon}
-              </div>
-              <h3 className="text-xl font-bold mb-3">{benefit.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">{benefit.description}</p>
-            </motion.div>
-          ))}
-        </div>
-
         <div id="ingredients" className="mb-20">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
