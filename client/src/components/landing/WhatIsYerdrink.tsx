@@ -3,10 +3,17 @@ import { motion } from "framer-motion";
 import { Zap, Droplets, Check, Heart } from "lucide-react";
 
 const ingredients = [
-  { name: "Organic Yerba Mate", description: "South American super-leaf providing balanced energy and antioxidants.", icon: "🍃" },
-  { name: "Coconut Water", description: "Nature's sports drink, packed with potassium for hydration.", icon: "🥥" },
-  { name: "Pink Himalayan Salt", description: "Essential trace minerals to replenish what you sweat out.", icon: "🧂" },
-  { name: "Real Lime Juice", description: "Fresh, zesty flavor without artificial additives.", icon: "🍋" }
+  { name: "Organic Green Yerba Mate Extract", description: "Plant-powered caffeine with naturally occurring antioxidants for smooth, sustained energy — no synthetic stimulants.", icon: "🌱" },
+  { name: "Organic Performance Coconut Water", description: "Naturally rich in electrolytes like potassium to support hydration, muscle function, and recovery.", icon: "🥥" },
+  { name: "Organic Lemon Juice Concentrate", description: "A natural source of vitamin C that adds bright flavor and antioxidant support.", icon: "🍋" },
+  { name: "Organic Lime Juice Concentrate", description: "Packed with refreshing citrus oils and phytonutrients to support digestion and immune health.", icon: "🍈" },
+  { name: "Magnesium Citrate from Seawater", description: "Highly bioavailable magnesium to support muscle performance, hydration balance, and nervous system health.", icon: "💧" },
+  { name: "Organic Natural Damiana Extract", description: "A botanical traditionally used to support mood, focus, and overall vitality.", icon: "🌸" },
+  { name: "Organic Erythritol", description: "A plant-based sweetener that delivers clean sweetness without added sugar or blood sugar spikes.", icon: "🍃" },
+  { name: "Organic Turbinado Sugar", description: "Minimally processed raw cane sugar that retains natural molasses notes for a more balanced, less refined sweetness.", icon: "🍬" },
+  { name: "Organic Molasses", description: "Contains trace minerals like iron and potassium while adding natural depth and richness.", icon: "🍯" },
+  { name: "Organic Bourbon Vanilla Extract", description: "Real vanilla packed with antioxidant compounds that enhance flavor naturally.", icon: "🌼" },
+  { name: "Ancient Ocean Himalayan Pink Salt", description: "Unrefined mineral salt that helps support electrolyte balance and proper hydration.", icon: "🧂" },
 ];
 
 const deepSeaElectrolytes = [
@@ -109,7 +116,7 @@ export default function WhatIsYerdrink() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3 }}
             >
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
                 {ingredients.map((ing, index) => (
                   <div
                     key={index}
