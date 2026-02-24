@@ -6,7 +6,7 @@ import WhyItsDifferent from "@/components/landing/WhyItsDifferent";
 import Mission from "@/components/landing/Mission";
 import Ambassador from "@/components/landing/Ambassador";
 import Wholesale from "@/components/landing/Wholesale";
-import Press from "@/components/landing/Press";
+
 import Footer from "@/components/landing/Footer";
 
 export default function Home() {
@@ -21,7 +21,7 @@ export default function Home() {
         <Mission />
         <Ambassador />
         <Wholesale />
-        <Press />
+
       </main>
       <Footer />
     </div>
