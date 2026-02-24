@@ -2,17 +2,17 @@ import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 
 const ingredients = [
-  { name: "Organic Green Yerba Mate Extract", description: "Plant-powered caffeine with naturally occurring antioxidants for smooth, sustained energy — no synthetic stimulants.", icon: "🌱" },
-  { name: "Organic Performance Coconut Water", description: "Naturally rich in electrolytes like potassium to support hydration, muscle function, and recovery.", icon: "🥥" },
-  { name: "Organic Lemon Juice Concentrate", description: "A natural source of vitamin C that adds bright flavor and antioxidant support.", icon: "🍋" },
-  { name: "Organic Lime Juice Concentrate", description: "Packed with refreshing citrus oils and phytonutrients to support digestion and immune health.", icon: "🍈" },
-  { name: "Magnesium Citrate from Deep Sea Electrolytes", description: "Highly bioavailable magnesium to support muscle performance, hydration balance, and nervous system health.", icon: "💧" },
-  { name: "Organic Natural Damiana Extract", description: "A botanical traditionally used to support mood, focus, and overall vitality.", icon: "🌸" },
-  { name: "Organic Erythritol", description: "A plant-based sweetener that delivers clean sweetness without added sugar or blood sugar spikes.", icon: "🍃" },
-  { name: "Organic Turbinado Sugar", description: "Minimally processed raw cane sugar that retains natural molasses notes for a more balanced, less refined sweetness.", icon: "🍬" },
-  { name: "Organic Molasses", description: "Contains trace minerals like iron and potassium while adding natural depth and richness.", icon: "🍯" },
-  { name: "Organic Vanilla Extract", description: "Real vanilla packed with antioxidant compounds that enhance flavor naturally.", icon: "🌼" },
-  { name: "Ancient Ocean Himalayan Pink Salt", description: "Unrefined mineral salt that helps support electrolyte balance and proper hydration.", icon: "🧂" },
+  { name: "Organic Green Yerba Mate Extract", description: "Plant-powered caffeine with naturally occurring antioxidants for smooth, sustained energy — no synthetic stimulants." },
+  { name: "Organic Performance Coconut Water", description: "Naturally rich in electrolytes like potassium to support hydration, muscle function, and recovery." },
+  { name: "Organic Lemon Juice Concentrate", description: "A natural source of vitamin C that adds bright flavor and antioxidant support." },
+  { name: "Organic Lime Juice Concentrate", description: "Packed with refreshing citrus oils and phytonutrients to support digestion and immune health." },
+  { name: "Magnesium Citrate from Deep Sea Electrolytes", description: "Highly bioavailable magnesium to support muscle performance, hydration balance, and nervous system health." },
+  { name: "Organic Natural Damiana Extract", description: "A botanical traditionally used to support mood, focus, and overall vitality." },
+  { name: "Organic Erythritol", description: "A plant-based sweetener that delivers clean sweetness without added sugar or blood sugar spikes." },
+  { name: "Organic Turbinado Sugar", description: "Minimally processed raw cane sugar that retains natural molasses notes for a more balanced, less refined sweetness." },
+  { name: "Organic Molasses", description: "Contains trace minerals like iron and potassium while adding natural depth and richness." },
+  { name: "Organic Vanilla Extract", description: "Real vanilla packed with antioxidant compounds that enhance flavor naturally." },
+  { name: "Ancient Ocean Himalayan Pink Salt", description: "Unrefined mineral salt that helps support electrolyte balance and proper hydration." },
 ];
 
 const badges = [
@@ -85,7 +85,6 @@ export default function WhatIsYerdrink() {
                 transition={{ delay: index * 0.05 }}
                 className="group p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-100 dark:border-zinc-800 hover:border-primary/50 transition-colors"
               >
-                <div className="text-4xl mb-4 group-hover:scale-110 transition-transform duration-300 inline-block">{ing.icon}</div>
                 <h4 className="font-bold text-lg mb-2">{ing.name}</h4>
                 <p className="text-sm text-muted-foreground">{ing.description}</p>
               </motion.div>
