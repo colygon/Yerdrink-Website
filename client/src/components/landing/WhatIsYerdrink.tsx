@@ -39,7 +39,7 @@ export default function WhatIsYerdrink() {
             className="text-center max-w-2xl mx-auto mb-10"
           >
             <h3 className="text-4xl md:text-5xl font-display font-black mb-4 uppercase">
-              What's Inside <span className="text-primary">Matters</span>
+              "Yer" Ingredients <span className="text-primary">Matter</span>
             </h3>
             <p className="text-lg text-muted-foreground mb-8">
               We believe in transparency. No hidden blends, no chemical names you can't read. Just real, organic ingredients that work with your body.
