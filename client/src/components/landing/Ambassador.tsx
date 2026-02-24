@@ -60,7 +60,7 @@ export default function Ambassador() {
         >
           <h2 className="text-3xl sm:text-4xl md:text-6xl font-display font-black mb-6">BECOME AN<br className="sm:hidden" /> AMBASSADOR</h2>
           <p className="text-xl md:text-2xl font-medium mb-8 text-primary-foreground/80">
-            Join the team. Spread the energy. Earn rewards and make an impact.
+            Join the team. Share the new standard. Earn rewards, unlock experiences and make an impact.
           </p>
 
           <Button 
