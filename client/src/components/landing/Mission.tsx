@@ -35,7 +35,7 @@ export default function Mission() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-1 bg-white/20 rounded-full backdrop-blur-sm text-sm font-bold tracking-wider mb-2">
               <Globe className="w-4 h-4" />
-              OUR MISSION
+              GIVING BACK
             </div>
             
             <h2 className="text-5xl md:text-7xl font-display font-black leading-none">

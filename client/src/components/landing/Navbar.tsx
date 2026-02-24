@@ -30,7 +30,7 @@ export default function Navbar() {
   const navLinks = [
     { name: "About", id: "about" },
     { name: "Ingredients", id: "ingredients" },
-    { name: "Mission", id: "mission" },
+    { name: "Giving Back", id: "mission" },
     { name: "Ambassador", id: "ambassador" },
     { name: "Wholesale", id: "wholesale" },
   ];
