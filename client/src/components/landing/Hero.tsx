@@ -4,7 +4,7 @@ import { ArrowRight, ChevronDown, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import heroBg from "@assets/IMG_0598_1771455147389.jpeg";
-import canImage from "@assets/Untitled_design_(2)_1771455156832.png";
+
 
 
 export default function Hero() {
@@ -52,13 +52,13 @@ export default function Hero() {
       </div>
 
       <div className="container relative z-10 px-4 h-full flex flex-col justify-center">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div className="flex flex-col items-center justify-center">
           
           <motion.div 
-            initial={{ opacity: 0, x: -50 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-center lg:text-left order-2 lg:order-1 pt-0 lg:pt-32"
+            className="text-center pt-0 lg:pt-32"
           >
             <h2 className="text-sm md:text-base font-bold tracking-[0.1em] md:tracking-[0.15em] uppercase mb-4 w-full mt-4 lg:mt-0" style={{ color: '#d4a017', textShadow: '0 0 10px rgba(212, 160, 23, 0.6), 0 0 20px rgba(212, 160, 23, 0.3), 0 0 40px rgba(212, 160, 23, 0.15)' }}>
               <span className="bg-gradient-to-r from-yellow-400 via-amber-300 to-yellow-400 bg-clip-text text-transparent drop-shadow-lg" style={{ filter: 'drop-shadow(0 0 8px rgba(255, 200, 50, 0.5))' }}>Clean Energy • Electrolytes • Impact</span>
@@ -105,20 +105,6 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 50, rotate: 5 }}
-            animate={{ opacity: 1, y: 0, rotate: 0 }}
-            transition={{ duration: 0.8, delay: 0.2, type: "spring" }}
-            className="relative order-1 lg:order-2 flex justify-center mt-[100px] lg:mt-0"
-          >
-            <div className="relative w-full max-w-[220px] md:max-w-[220px] lg:max-w-[315px]">
-              <img 
-                src={canImage} 
-                alt="Yerdrink Can" 
-                className="relative z-10 w-full h-auto object-contain"
-              />
-            </div>
-          </motion.div>
 
         </div>
       </div>
