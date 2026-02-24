@@ -38,7 +38,7 @@ export default function WhatIsYerdrink() {
             viewport={{ once: true }}
             className="text-center max-w-2xl mx-auto mb-10"
           >
-            <h3 className="text-5xl md:text-6xl font-display font-black mb-4 uppercase">
+            <h3 className="text-3xl sm:text-5xl md:text-6xl font-display font-black mb-4 uppercase">
               Yer Ingredients <span className="text-primary">Matter</span>
             </h3>
             <p className="text-lg text-muted-foreground mb-8">
