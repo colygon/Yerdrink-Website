@@ -17,6 +17,7 @@ const ingredients = [
 ];
 
 const badges = [
+  "USDA Organic Certified Ingredients",
   "Gluten Free",
   "Vegan",
   "Non-GMO",
