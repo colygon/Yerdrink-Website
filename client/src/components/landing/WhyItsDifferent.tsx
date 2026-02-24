@@ -29,7 +29,7 @@ export default function WhyItsDifferent() {
       
       <div className="container px-4 mx-auto relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-display font-black mb-6">WHY YERDRINK?</h2>
+          <h2 className="text-4xl md:text-5xl font-display font-black mb-6">Energy Drinks are Dead.</h2>
           <p className="text-xl text-zinc-400 max-w-2xl mx-auto">
             Most energy drinks borrow energy from tomorrow. We provide fuel for today.
           </p>
