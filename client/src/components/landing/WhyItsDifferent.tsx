@@ -29,7 +29,7 @@ export default function WhyItsDifferent() {
       
       <div className="container px-4 mx-auto relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-display font-black mb-6">Energy Drinks are Dead.</h2>
+          <h2 className="text-4xl md:text-5xl font-display font-black mb-6">Why Yerdrink?</h2>
           <p className="text-xl text-zinc-400 max-w-2xl mx-auto">
             Energy Drinks are Dead. We redesigned energy from the ground up. No synthetic caffeine, no crash, no questionable ingredients. Just pure plant-powered performance.
           </p>
