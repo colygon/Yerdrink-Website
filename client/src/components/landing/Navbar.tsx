@@ -21,7 +21,7 @@ export default function Navbar() {
     setMobileMenuOpen(false);
     const element = document.getElementById(id);
     if (element) {
-      const offset = id === "ingredients" ? 90 : 80;
+      const offset = id === "ingredients" ? 120 : 80;
       const top = element.getBoundingClientRect().top + window.pageYOffset - offset;
       window.scrollTo({ top, behavior: "smooth" });
     }
