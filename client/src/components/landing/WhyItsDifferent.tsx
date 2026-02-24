@@ -56,12 +56,12 @@ export default function WhyItsDifferent() {
                   <p className="text-xl font-display font-bold text-white pl-7">{item.yerdrink}</p>
                 </div>
                 
-                <div className="opacity-50">
-                  <div className="flex items-center gap-2 mb-1 text-zinc-500">
+                <div>
+                  <div className="flex items-center gap-2 mb-1 text-red-400">
                     <X className="w-5 h-5" />
                     <span className="font-bold text-lg">The Others</span>
                   </div>
-                  <p className="text-lg pl-7">{item.others}</p>
+                  <p className="text-lg text-zinc-200 pl-7">{item.others}</p>
                 </div>
 
                 <p className="text-sm text-zinc-400 pt-4 border-t border-zinc-800 mt-4">
