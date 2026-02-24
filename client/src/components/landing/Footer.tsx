@@ -69,7 +69,7 @@ export default function Footer() {
             <ul className="space-y-4 text-zinc-400">
               <li><a href="#about" className="hover:text-primary transition-colors">About Us</a></li>
               <li><a href="#ingredients" className="hover:text-primary transition-colors">Ingredients</a></li>
-              <li><a href="#mission" className="hover:text-primary transition-colors">Our Mission</a></li>
+              <li><a href="#mission" className="hover:text-primary transition-colors">Giving Back</a></li>
               <li><a href="#ambassador" className="hover:text-primary transition-colors">Ambassadors</a></li>
             </ul>
           </div>
