@@ -12,7 +12,7 @@ const ingredients = [
   { name: "Organic Erythritol", description: "A plant-based sweetener that delivers clean sweetness without added sugar or blood sugar spikes.", icon: "🍃" },
   { name: "Organic Turbinado Sugar", description: "Minimally processed raw cane sugar that retains natural molasses notes for a more balanced, less refined sweetness.", icon: "🍬" },
   { name: "Organic Molasses", description: "Contains trace minerals like iron and potassium while adding natural depth and richness.", icon: "🍯" },
-  { name: "Organic Bourbon Vanilla Extract", description: "Real vanilla packed with antioxidant compounds that enhance flavor naturally.", icon: "🌼" },
+  { name: "Organic Vanilla Extract", description: "Real vanilla packed with antioxidant compounds that enhance flavor naturally.", icon: "🌼" },
   { name: "Ancient Ocean Himalayan Pink Salt", description: "Unrefined mineral salt that helps support electrolyte balance and proper hydration.", icon: "🧂" },
 ];
 
