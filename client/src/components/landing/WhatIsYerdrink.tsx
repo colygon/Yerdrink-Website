@@ -83,7 +83,7 @@ export default function WhatIsYerdrink() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="group p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-100 dark:border-zinc-800 hover:border-primary/50 transition-colors"
+                className="group p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-100 dark:border-zinc-800 hover:border-primary/50 transition-colors text-center"
               >
                 <h4 className="font-bold text-lg mb-2">{ing.name}</h4>
                 <p className="text-sm text-muted-foreground">{ing.description}</p>
