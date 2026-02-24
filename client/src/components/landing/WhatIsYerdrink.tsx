@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 
 const ingredients = [
-  { name: "Organic Green Yerba Mate Extract", description: "Plant-powered caffeine with naturally occurring antioxidants for smooth, sustained energy — no synthetic stimulants." },
+  { name: "Organic Yerba Mate", description: "Plant-powered caffeine with naturally occurring antioxidants for smooth, sustained energy — no synthetic stimulants." },
   { name: "Organic Performance Coconut Water", description: "Naturally rich in electrolytes like potassium to support hydration, muscle function, and recovery." },
   { name: "Organic Lemon Juice Concentrate", description: "A natural source of vitamin C that adds bright flavor and antioxidant support." },
   { name: "Organic Lime Juice Concentrate", description: "Packed with refreshing citrus oils and phytonutrients to support digestion and immune health." },
