@@ -5,7 +5,7 @@ import WhatIsYerdrink from "@/components/landing/WhatIsYerdrink";
 import IngredientsBreakdown from "@/components/landing/IngredientsBreakdown";
 import WhyItsDifferent from "@/components/landing/WhyItsDifferent";
 import Mission from "@/components/landing/Mission";
-import SocialFeed from "@/components/landing/SocialFeed";
+
 import Ambassador from "@/components/landing/Ambassador";
 import Wholesale from "@/components/landing/Wholesale";
 import Press from "@/components/landing/Press";
@@ -24,7 +24,7 @@ export default function Home() {
         <DeepSeaElectrolytes />
         <WhyItsDifferent />
         <Mission />
-        <SocialFeed />
+
         <Ambassador />
         <Wholesale />
         <Press />
