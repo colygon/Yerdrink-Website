@@ -6,7 +6,7 @@ const ingredients = [
   { name: "Organic Performance Coconut Water", description: "Naturally rich in electrolytes like potassium to support hydration, muscle function, and recovery.", icon: "🥥" },
   { name: "Organic Lemon Juice Concentrate", description: "A natural source of vitamin C that adds bright flavor and antioxidant support.", icon: "🍋" },
   { name: "Organic Lime Juice Concentrate", description: "Packed with refreshing citrus oils and phytonutrients to support digestion and immune health.", icon: "🍈" },
-  { name: "Magnesium Citrate from Seawater", description: "Highly bioavailable magnesium to support muscle performance, hydration balance, and nervous system health.", icon: "💧" },
+  { name: "Magnesium Citrate from Deep Sea Electrolytes", description: "Highly bioavailable magnesium to support muscle performance, hydration balance, and nervous system health.", icon: "💧" },
   { name: "Organic Natural Damiana Extract", description: "A botanical traditionally used to support mood, focus, and overall vitality.", icon: "🌸" },
   { name: "Organic Erythritol", description: "A plant-based sweetener that delivers clean sweetness without added sugar or blood sugar spikes.", icon: "🍃" },
   { name: "Organic Turbinado Sugar", description: "Minimally processed raw cane sugar that retains natural molasses notes for a more balanced, less refined sweetness.", icon: "🍬" },
