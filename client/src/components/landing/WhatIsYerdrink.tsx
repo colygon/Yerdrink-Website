@@ -30,10 +30,10 @@ const badges = [
 export default function WhatIsYerdrink() {
 
   return (
-    <section id="about" className="py-12 md:py-20 bg-zinc-50 dark:bg-zinc-950">
+    <section id="ingredients" className="py-12 md:py-20 bg-zinc-50 dark:bg-zinc-950">
       <div className="container px-4 mx-auto">
 
-        <div id="ingredients">
+        <div>
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
