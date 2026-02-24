@@ -27,7 +27,7 @@ export default function Mission() {
               <span className="text-blue-200">WELLS BUILT THERE.</span>
             </h2>
             
-            <p className="text-xl text-blue-50 max-w-xl leading-relaxed font-medium">
+            <p className="text-xl text-blue-50 max-w-xl mx-auto leading-relaxed font-medium text-center">
               Every can of Yerdrink helps bring clean water to communities in need. We believe beverage can be a force multiplier for community and global good.
             </p>
             
