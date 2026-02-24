@@ -13,6 +13,7 @@ const ingredients = [
   { name: "Organic Molasses", description: "Contains trace minerals like iron and potassium while adding natural depth and richness." },
   { name: "Organic Vanilla Extract", description: "Real vanilla packed with antioxidant compounds that enhance flavor naturally." },
   { name: "Ancient Ocean Himalayan Pink Salt", description: "Unrefined mineral salt that helps support electrolyte balance and proper hydration." },
+  { name: "Light Carbonation", description: "Subtle bubbles that promote gentle digestion and elevate natural hydration." },
 ];
 
 const badges = [
