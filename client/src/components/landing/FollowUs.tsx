@@ -25,7 +25,7 @@ const linktreeLinks = [
 
 export default function FollowUs() {
   return (
-    <section className="pt-20 pb-16 bg-black text-white">
+    <section className="py-16 bg-black text-white">
       <div className="container px-4 mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
