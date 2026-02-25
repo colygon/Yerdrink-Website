@@ -24,7 +24,8 @@ const badges = [
   "Kosher",
   "Soy Free",
   "No Artificial Colors",
-  "No Preservatives"
+  "No Preservatives",
+  "Non-Alcoholic"
 ];
 
 export default function WhatIsYerdrink() {
