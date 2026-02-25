@@ -63,7 +63,7 @@ export default function Wholesale() {
             </div>
             <h2 className="text-3xl md:text-5xl font-display font-bold mb-4">STOCK YERDRINK</h2>
             <p className="text-zinc-400 text-lg max-w-xl">
-              Partner with us to bring clean energy to your customers. Perfect for gyms, bars, clubs, restaurants, cafes, wellness studios, and independent grocers.
+              Upgrade your beverage set. Lead the shift beyond outdated drinks. Perfect for gyms, bars, clubs, restaurants, cafes, wellness studios, and independent grocers.
             </p>
           </div>
           
