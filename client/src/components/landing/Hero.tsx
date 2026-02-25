@@ -70,7 +70,7 @@ export default function Hero() {
             <p className="text-lg sm:text-xl md:text-2xl text-gray-200 mb-8 max-w-4xl mx-auto lg:mx-0 leading-relaxed text-center lg:text-left">
               <span className="sm:hidden">The original organic sparkling yerba mate infused with coconut water and electrolytes.</span>
               <span className="hidden sm:inline">The original organic sparkling yerba mate<br />infused with coconut water and electrolytes.</span><br />
-              <span className="font-bold">Built for Whatever's Next</span>
+              <span className="font-bold">Built For Whatever's Next</span>
             </p>
             
             <div className="hidden lg:block">
