@@ -59,7 +59,7 @@ export default function WhatIsYerdrink() {
                 transition={{ delay: index * 0.05 }}
                 className="group p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-100 dark:border-zinc-800 hover:border-primary/50 transition-colors text-center"
               >
-                <h4 className="font-bold text-lg mb-2">{ing.name}</h4>
+                <h4 className="font-bold text-lg mb-2 whitespace-nowrap">{ing.name}</h4>
                 <p className="text-base text-zinc-600 dark:text-zinc-300">{ing.description}</p>
               </motion.div>
             ))}
