@@ -13,7 +13,7 @@ const ingredients = [
   { name: "Organic Molasses", description: "Contains trace minerals like iron and potassium while adding natural depth and richness." },
   { name: "Organic Vanilla Extract", description: "Real vanilla packed with antioxidant compounds that enhance flavor naturally." },
   { name: "Light Carbonation", description: "Subtle bubbles that promote gentle digestion and elevate natural hydration." },
-  { name: "Ancient Himalayan Pink Salt", description: "Unrefined mineral salt that helps support electrolyte balance and proper hydration." },
+  { name: "Ancient Himalayan\nPink Salt", description: "Unrefined mineral salt that helps support electrolyte balance and proper hydration." },
 ];
 
 const badges = [
@@ -59,7 +59,7 @@ export default function WhatIsYerdrink() {
                 transition={{ delay: index * 0.05 }}
                 className="group p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-100 dark:border-zinc-800 hover:border-primary/50 transition-colors text-center"
               >
-                <h4 className="font-bold text-base sm:text-lg mb-2">{ing.name}</h4>
+                <h4 className="font-bold text-base sm:text-lg mb-2" style={{ whiteSpace: 'pre-line' }}>{ing.name}</h4>
                 <p className="text-base text-zinc-600 dark:text-zinc-300">{ing.description}</p>
               </motion.div>
             ))}
